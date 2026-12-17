@@ -1,0 +1,43 @@
+{
+ "terminos": {
+  "title": {"es": "Términos de uso y de venta", "en": "Terms of use and sale"},
+  "sections": [
+   {"h": {"es": "Quién vende", "en": "Who sells"},
+    "p": {"es": "PadDesk lo desarrolla __OWNER__ (__COUNTRY__). __STORE_ES__", "en": "PadDesk is developed by __OWNER__ (__COUNTRY_EN__). __STORE_EN__"}},
+   {"h": {"es": "PadDesk gratis", "en": "Free PadDesk"},
+    "p": {"es": "La versión gratuita es software libre bajo la licencia MIT: puedes usarla, copiarla y modificarla, también con fines comerciales, conservando el aviso de licencia.", "en": "The free version is open-source software under the MIT license: you may use, copy and modify it, including commercially, keeping the license notice."}},
+   {"h": {"es": "Licencia de PadDesk Pro", "en": "PadDesk Pro license"},
+    "p": {"es": "Al comprar PadDesk Pro recibes una licencia personal, para una persona, que puedes usar en tus propias computadoras. Sirve para todas las versiones 3.x, funciona sin internet y no caduca. No puedes revender, compartir públicamente ni publicar tu licencia o el paquete Pro.", "en": "Buying PadDesk Pro gives you a personal license, for one person, to use on your own computers. It covers every 3.x version, works offline and doesn't expire. You may not resell, publicly share or publish your license or the Pro package."}},
+   {"h": {"es": "Sin garantías", "en": "No warranty"},
+    "p": {"es": "PadDesk se ofrece “tal cual”, sin garantías de ningún tipo. Ponemos cuidado en que sea seguro y estable, pero no respondemos por daños derivados de su uso, en la medida en que la ley lo permita. Los botones ejecutan en tu computadora las acciones que tú configuras.", "en": "PadDesk is provided “as is”, without warranties of any kind. We take care to make it safe and stable, but to the extent the law allows we are not liable for damages arising from its use. Buttons run on your computer the actions you set up."}},
+   {"h": {"es": "Cambios y ley aplicable", "en": "Changes and governing law"},
+    "p": {"es": "Podemos actualizar estos términos; la fecha de arriba indica la última versión. Se rigen por las leyes de __COUNTRY__, sin perjuicio de los derechos que te dé la ley de tu país como consumidor.", "en": "We may update these terms; the date above shows the latest version. They are governed by the laws of __COUNTRY_EN__, without prejudice to the rights your country's consumer law gives you."}}
+  ]
+ },
+ "reembolsos": {
+  "title": {"es": "Política de reembolsos", "en": "Refund policy"},
+  "sections": [
+   {"h": {"es": "14 días, sin preguntas", "en": "14 days, no questions asked"},
+    "p": {"es": "Si PadDesk Pro no te convence, pide el reembolso dentro de los 14 días siguientes a la compra y te devolvemos el importe completo, sin preguntas.", "en": "If PadDesk Pro isn't right for you, ask for a refund within 14 days of purchase and you'll get the full amount back, no questions asked."}},
+   {"h": {"es": "Cómo pedirlo", "en": "How to ask"},
+    "p": {"es": "__REFUND_ES__ Indica el correo con el que compraste.", "en": "__REFUND_EN__ Include the email you bought with."}},
+   {"h": {"es": "Qué pasa con la licencia", "en": "What happens to the license"},
+    "p": {"es": "Al reembolsarse la compra, la licencia deja de ser válida y no se emiten nuevas para ese pedido.", "en": "Once a purchase is refunded the license is no longer valid and no new ones are issued for that order."}}
+  ]
+ },
+ "privacidad": {
+  "title": {"es": "Política de privacidad", "en": "Privacy policy"},
+  "sections": [
+   {"h": {"es": "La app no recoge datos", "en": "The app collects no data"},
+    "p": {"es": "PadDesk funciona solo dentro de tu red: la tablet habla con tu computadora y con nadie más. No tiene cuentas, no envía estadísticas de uso y no hay servidores de PadDesk que reciban tu información. Tu configuración y tus claves quedan en tu computadora.", "en": "PadDesk works only inside your network: the tablet talks to your computer and nobody else. There are no accounts, no usage statistics are sent and there are no PadDesk servers that receive your information. Your settings and keys stay on your computer."}},
+   {"h": {"es": "Conexiones que tú activas", "en": "Connections you turn on"},
+    "p": {"es": "Algunas funciones opcionales se conectan a servicios que tú eliges: el clima, tu calendario, Home Assistant, la IA que configures o la búsqueda de actualizaciones en GitHub. Esos datos van directo de tu computadora a ese servicio, según sus propias políticas.", "en": "Some optional features connect to services you choose: weather, your calendar, Home Assistant, the AI you set up or the update check on GitHub. That data goes straight from your computer to that service, under its own policies."}},
+   {"h": {"es": "Compras", "en": "Purchases"},
+    "p": {"es": "Los pagos los procesa __STORE_NAME__, que recibe los datos necesarios para cobrar según su política de privacidad. Nosotros solo recibimos tu nombre, tu correo y tu país, y los usamos para enviarte la licencia y darte soporte. No los vendemos ni los compartimos.", "en": "Payments are processed by __STORE_NAME__, which receives the data needed to charge you under its own privacy policy. We only receive your name, email and country, and use them to send your license and give you support. We don't sell or share them."}},
+   {"h": {"es": "Esta página web", "en": "This website"},
+    "p": {"es": "Esta página está alojada en GitHub Pages, que puede registrar datos técnicos como tu dirección IP según la política de privacidad de GitHub. No usamos cookies ni herramientas de seguimiento.", "en": "This site is hosted on GitHub Pages, which may log technical data such as your IP address under GitHub's privacy policy. We use no cookies or tracking tools."}},
+   {"h": {"es": "Tus derechos", "en": "Your rights"},
+    "p": {"es": "Puedes pedir ver, corregir o borrar los datos de tu compra escribiendo a __CONTACT__.", "en": "You can ask to see, correct or delete your purchase data by writing to __CONTACT__."}}
+  ]
+ }
+}

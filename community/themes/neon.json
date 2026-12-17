@@ -1,0 +1,20 @@
+{
+  "id": "neon",
+  "name": {
+    "es": "Neón",
+    "en": "Neon"
+  },
+  "author": "PadDesk",
+  "preview": [
+    "#0b0014",
+    "#f0abfc",
+    "#22d3ee"
+  ],
+  "theme": {
+    "mode": "dark",
+    "accent": "#e879f9",
+    "wallpaper": "dusk",
+    "keyStyle": "ios",
+    "glass": true
+  }
+}

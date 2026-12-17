@@ -1,0 +1,122 @@
+{
+ "id": "escritura",
+ "icon": "✍️",
+ "author": "PadDesk",
+ "name": {
+  "es": "Escritura",
+  "en": "Writing"
+ },
+ "description": {
+  "es": "Formato rápido para Word y documentos.",
+  "en": "Quick formatting for Word and documents."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Escritura",
+   "en": "Writing"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Negrita",
+     "en": "Bold"
+    },
+    "icon": "𝐁",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+b"
+    }
+   },
+   {
+    "label": {
+     "es": "Cursiva",
+     "en": "Italic"
+    },
+    "icon": "𝐼",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+i"
+    }
+   },
+   {
+    "label": {
+     "es": "Subrayado",
+     "en": "Underline"
+    },
+    "icon": "U̲",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+u"
+    }
+   },
+   {
+    "label": {
+     "es": "Título 1",
+     "en": "Heading 1"
+    },
+    "icon": "H1",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "keys",
+     "keys": "mod+alt+1"
+    }
+   },
+   {
+    "label": {
+     "es": "Viñetas",
+     "en": "Bullets"
+    },
+    "icon": "•",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+l"
+    }
+   },
+   {
+    "label": {
+     "es": "Buscar",
+     "en": "Find"
+    },
+    "icon": "🔍",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+f"
+    }
+   },
+   {
+    "label": {
+     "es": "Comentario",
+     "en": "Comment"
+    },
+    "icon": "💬",
+    "color": "#e08a2e",
+    "action": {
+     "type": "keys",
+     "keys": "mod+alt+m"
+    }
+   },
+   {
+    "label": {
+     "es": "Guardar",
+     "en": "Save"
+    },
+    "icon": "💾",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "mod+s"
+    }
+   }
+  ],
+  "apps": [
+   "winword",
+   "microsoft word"
+  ]
+ }
+}

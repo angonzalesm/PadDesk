@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PadDesk · Tu iPad viejo, ahora es el centro de control de tu PC</title>
+<meta name="claude:search" content="Landing page for PadDesk, a free open-source app that turns an old iPad or Android tablet into a touch control panel for a Windows or Mac computer. Dark page with a big headline, a live interactive demo inside an iPad frame, feature cards, a compatibility table, free vs Pro pricing and an FAQ, in Spanish and English. Similar to a Stream Deck product site.">
+<meta name="description" content="PadDesk convierte una tablet que ya no usas en un panel táctil para tu PC con Windows o Mac: botones, una isla tipo Dynamic Island y widgets. Gratis, en español y sin nube.">
+<meta property="og:title" content="PadDesk · Tu iPad viejo, ahora es el centro de control de tu PC">
+<meta property="og:description" content="Botones que cambian según la app, la música siempre a la vista y una isla como la del iPhone. Gratis y de código abierto.">
+<meta property="og:image" content="og.png">
+<link rel="icon" href="icon.png">
+<style>
+:root { --bg: #07090e; --bg2: #0d1119; --card: rgba(255,255,255,.045); --line: rgba(255,255,255,.08); --tx: #eef1f7; --tx2: #a2abbd; --tx3: #7d869a;
+  --accent: #4f8cff; --accent2: #8b5cf6; --good: #30d158; --r: 22px; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--tx); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.glow { position: absolute; inset: -20% -10% auto; height: 900px; z-index: -1; pointer-events: none;
+  background: radial-gradient(600px 380px at 25% 30%, rgba(79,140,255,.28), transparent 70%), radial-gradient(520px 360px at 78% 20%, rgba(139,92,246,.24), transparent 70%); }
+nav { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); background: rgba(7,9,14,.72); border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; align-items: center; height: 64px; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; }
+.brand img { width: 30px; height: 30px; border-radius: 8px; }
+nav .links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; color: var(--tx2); }
+nav .links a { text-decoration: none; } nav .links a:hover { color: var(--tx); }
+.lang { border: 1px solid var(--line); background: transparent; color: var(--tx2); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 999px; font-weight: 650; font-size: 16px; text-decoration: none; border: 0; cursor: pointer; }
+.btn.primary { background: var(--tx); color: #0b0e14; } .btn.primary:hover { background: #fff; }
+.btn.ghost { border: 1px solid var(--line); color: var(--tx); background: var(--card); }
+header.hero { position: relative; padding: 84px 0 40px; text-align: center; overflow: hidden; }
+.eyebrow { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--tx2); font-size: 14px; margin-bottom: 22px; }
+h1 { font-size: clamp(40px, 6.4vw, 76px); line-height: 1.02; letter-spacing: -.035em; font-weight: 760; max-width: 900px; margin: 0 auto; }
+h1 .grad { background: linear-gradient(90deg, #7fb0ff, #b394ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { font-size: clamp(18px, 2.1vw, 21px); color: var(--tx2); max-width: 680px; margin: 22px auto 0; }
+.cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
+.fine { color: var(--tx3); font-size: 14px; margin-top: 14px; }
+.device { position: relative; width: min(980px, 100%); margin: 56px auto 0; padding: 22px; border-radius: 46px; background: linear-gradient(160deg, #2a2f3a, #14171e);
+  box-shadow: 0 60px 120px rgba(0,0,0,.6), inset 0 0 0 2px rgba(255,255,255,.06); }
+.device .screen { position: relative; aspect-ratio: 4 / 3; border-radius: 26px; overflow: hidden; background: #000; }
+.device iframe { position: absolute; top: 0; left: 0; width: 1024px; height: 768px; border: 0; transform-origin: 0 0; }
+.device .cam { position: absolute; top: 9px; left: 50%; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: #0a0c10; }
+.live { position: absolute; top: 34px; right: 40px; z-index: 2; font-size: 12px; color: #fff; background: rgba(0,0,0,.55); padding: 5px 10px; border-radius: 999px; }
+.live i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--good); margin-right: 6px; vertical-align: 1px; }
+section { padding: 96px 0 0; }
+h2 { font-size: clamp(30px, 4vw, 46px); letter-spacing: -.025em; line-height: 1.1; font-weight: 740; }
+.sub { color: var(--tx2); max-width: 640px; margin-top: 12px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 28px; }
+.card .ic { font-size: 34px; margin-bottom: 14px; }
+.card h3 { font-size: 21px; margin-bottom: 8px; letter-spacing: -.01em; }
+.card p { color: var(--tx2); font-size: 16px; }
+.steps { counter-reset: s; }
+.steps .card h3::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 10px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 15px; }
+.feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 36px; }
+.feat div { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; font-size: 15px; color: var(--tx2); }
+.feat b { display: block; color: var(--tx); font-size: 16px; margin-bottom: 2px; }
+table { width: 100%; border-collapse: collapse; margin-top: 32px; font-size: 16px; }
+th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+th { color: var(--tx3); font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; }
+td .ok { color: var(--good); font-weight: 700; }
+.price { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 40px; }
+.price .card { padding: 32px; }
+.price .amount { font-size: 40px; font-weight: 760; letter-spacing: -.02em; margin: 10px 0 4px; }
+.price ul { list-style: none; margin: 20px 0 26px; color: var(--tx2); }
+.price li { padding: 7px 0 7px 28px; position: relative; } .price li::before { content: '✓'; position: absolute; left: 0; color: var(--good); font-weight: 700; }
+.price .pro { border-color: rgba(79,140,255,.5); background: linear-gradient(160deg, rgba(79,140,255,.12), rgba(139,92,246,.08)); }
+details { border-bottom: 1px solid var(--line); padding: 20px 0; }
+summary { cursor: pointer; font-weight: 650; font-size: 18px; list-style: none; } summary::-webkit-details-marker { display: none; }
+summary::after { content: '+'; float: right; color: var(--tx3); } details[open] summary::after { content: '−'; }
+details p { color: var(--tx2); margin-top: 10px; max-width: 760px; }
+.final { text-align: center; padding: 110px 0 90px; }
+footer { border-top: 1px solid var(--line); color: var(--tx3); font-size: 14px; padding: 28px 0 40px; }
+footer .wrap { display: flex; gap: 20px; flex-wrap: wrap; }
+[data-en] { display: none; } html[lang=en] [data-es] { display: none; } html[lang=en] [data-en] { display: revert; }
+@media (max-width: 860px) { .grid3, .price { grid-template-columns: 1fr; } .feat { grid-template-columns: 1fr 1fr; } nav .links { display: none; } .device { padding: 12px; border-radius: 30px; } }
+@media (prefers-reduced-motion: no-preference) { .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s, transform .7s; } .reveal.in { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="icon.png" alt="">PadDesk</a>
+  <div class="links"><a href="#como"><span data-es>Cómo funciona</span><span data-en>How it works</span></a><a href="#funciones"><span data-es>Funciones</span><span data-en>Features</span></a><a href="#precios"><span data-es>Precios</span><span data-en>Pricing</span></a><a href="#preguntas"><span data-es>Preguntas</span><span data-en>FAQ</span></a></div>
+  <button class="lang" id="lang">EN</button>
+  <a class="btn primary" style="padding:9px 16px;font-size:14px" href="__REPO__/releases/latest"><span data-es>Descargar</span><span data-en>Download</span></a>
+</div></nav>
+
+<header class="hero"><div class="glow"></div><div class="wrap">
+  <span class="eyebrow"><span data-es>Gratis · Código abierto · Funciona en iPads con iOS 12</span><span data-en>Free · Open source · Works on iOS 12 iPads</span></span>
+  <h1><span data-es>Tu iPad viejo, ahora es el <span class="grad">centro de control</span> de tu PC.</span><span data-en>Your old iPad, now the <span class="grad">control center</span> of your PC.</span></h1>
+  <p class="lead"><span data-es>Botones que cambian según la app que usas, la música y tu próxima reunión siempre a la vista, y una isla como la del iPhone. Para Windows y Mac, sin nube y sin cuentas.</span><span data-en>Buttons that change with the app you're using, your music and next meeting always in view, and an island like the iPhone's. For Windows and Mac, no cloud, no accounts.</span></p>
+  <div class="cta">
+    <a class="btn primary" href="__REPO__/releases/latest"><span data-es>Descargar gratis</span><span data-en>Download free</span></a>
+    <a class="btn ghost" href="#demo"><span data-es>Pruébalo aquí abajo ↓</span><span data-en>Try it right below ↓</span></a>
+  </div>
+  <p class="fine"><span data-es>Windows 10/11 · macOS 12+ · iPad iOS 12+ · Android 7+</span><span data-en>Windows 10/11 · macOS 12+ · iPad iOS 12+ · Android 7+</span></p>
+  <div class="device" id="demo"><div class="cam"></div><span class="live"><i></i><span data-es>Demo en vivo · tócala</span><span data-en>Live demo · tap it</span></span>
+    <div class="screen"><iframe id="frame" src="panel.html#k=demo" title="PadDesk demo"></iframe></div></div>
+</div></header>
+
+<section id="como"><div class="wrap">
+  <h2 class="reveal"><span data-es>Listo en 5 minutos.</span><span data-en>Ready in 5 minutes.</span></h2>
+  <p class="sub reveal"><span data-es>Sin apps de la App Store: el panel corre en el navegador de la tablet, por eso funciona incluso en iPads que Apple dejó de actualizar.</span><span data-en>No App Store app: the panel runs in the tablet's browser, so it even works on iPads Apple stopped updating.</span></p>
+  <div class="grid3 steps">
+    <div class="card reveal"><h3><span data-es>Instala en tu PC</span><span data-en>Install on your PC</span></h3><p><span data-es>Descarga PadDesk para Windows o Mac. Un asistente te guía y crea un PIN seguro.</span><span data-en>Download PadDesk for Windows or Mac. An assistant guides you and creates a secure PIN.</span></p></div>
+    <div class="card reveal"><h3><span data-es>Escanea el QR</span><span data-en>Scan the QR</span></h3><p><span data-es>Con la cámara de la tablet. Se abre el panel, ya conectado a tu PC.</span><span data-en>With the tablet's camera. The panel opens, already connected to your PC.</span></p></div>
+    <div class="card reveal"><h3><span data-es>Úsala todos los días</span><span data-en>Use it every day</span></h3><p><span data-es>Ponla junto al monitor. Elige un diseño de la galería o arma el tuyo con el editor visual.</span><span data-en>Put it next to your monitor. Pick a design from the gallery or build yours with the visual editor.</span></p></div>
+  </div>
+</div></section>
+
+<section id="funciones"><div class="wrap">
+  <h2 class="reveal"><span data-es>Lo que la hace distinta.</span><span data-en>What makes it different.</span></h2>
+  <div class="grid3">
+    <div class="card reveal"><div class="ic">⚡</div><h3><span data-es>Botones que se adaptan</span><span data-en>Buttons that adapt</span></h3><p><span data-es>Abres Excel y aparecen tus atajos de Excel; entras a una reunión y aparecen micrófono y cámara. La pestaña “Para ti” aprende qué usas a cada hora.</span><span data-en>Open Excel and your Excel shortcuts appear; join a meeting and mic and camera show up. The “For you” tab learns what you use at each time of day.</span></p></div>
+    <div class="card reveal"><div class="ic">🏝️</div><h3><span data-es>La isla</span><span data-en>The island</span></h3><p><span data-es>Como la Dynamic Island del iPhone: la canción que suena, tu próxima reunión con botón para unirte, temporizadores y avisos de tu PC.</span><span data-en>Like the iPhone's Dynamic Island: the song playing, your next meeting with a join button, timers and alerts from your PC.</span></p></div>
+    <div class="card reveal"><div class="ic">🖥️</div><h3><span data-es>Un monitor más</span><span data-en>One more monitor</span></h3><p><span data-es>Muestra una pantalla de tu PC en la tablet y contrólala con el dedo, con la isla y tus atajos siempre a la vista.</span><span data-en>Show one of your PC's screens on the tablet and control it by touch, with the island and your shortcuts always in view.</span></p></div>
+  </div>
+  <div class="feat">
+    <div class="reveal"><b>🎛️ <span data-es>Modos automáticos</span><span data-en>Automatic modes</span></b><span data-es>Trabajo, reunión, casa y noche</span><span data-en>Work, meeting, home and night</span></div>
+    <div class="reveal"><b>✍️ <span data-es>Gestos</span><span data-en>Gestures</span></b><span data-es>Dibuja ✓ o ○ para pulsar un botón</span><span data-en>Draw ✓ or ○ to press a button</span></div>
+    <div class="reveal"><b>📁 <span data-es>Archivos</span><span data-en>Files</span></b><span data-es>Fotos de la tablet a la PC</span><span data-en>Photos from tablet to PC</span></div>
+    <div class="reveal"><b>⏺ <span data-es>Macros</span><span data-en>Macros</span></b><span data-es>Grábalo una vez, repítelo con un toque</span><span data-en>Record once, replay with a tap</span></div>
+    <div class="reveal"><b>🏠 Home Assistant</b><span data-es>Luces y enchufes en un widget</span><span data-en>Lights and plugs in a widget</span></div>
+    <div class="reveal"><b>🔋 <span data-es>Cuida la batería</span><span data-en>Battery care</span></b><span data-es>Entre 40% y 80% con un enchufe inteligente</span><span data-en>40–80% with a smart plug</span></div>
+    <div class="reveal"><b>🎙️ <span data-es>En el aire</span><span data-en>On Air</span></b><span data-es>Letrero automático en tus llamadas</span><span data-en>Automatic sign during calls</span></div>
+    <div class="reveal"><b>🌍 <span data-es>5 idiomas</span><span data-en>5 languages</span></b>Español, English, Português, Français, Deutsch</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="reveal"><span data-es>¿Funciona con mi tablet?</span><span data-en>Does it work with my tablet?</span></h2>
+  <table class="reveal">
+    <tr><th><span data-es>Dispositivo</span><span data-en>Device</span></th><th><span data-es>Estado</span><span data-en>Status</span></th><th><span data-es>Notas</span><span data-en>Notes</span></th></tr>
+    <tr><td>iPad Air 1, iPad mini 2/3 (iOS 12)</td><td class="ok"><span class="ok">✓</span></td><td><span data-es>Modo ligero automático para que vaya fluido</span><span data-en>Automatic light mode so it stays smooth</span></td></tr>
+    <tr><td><span data-es>iPad con iOS 13 o más nuevo</span><span data-en>iPad on iOS 13 or later</span></td><td><span class="ok">✓</span></td><td><span data-es>Todas las funciones</span><span data-en>Every feature</span></td></tr>
+    <tr><td>Android 7+ (Chrome)</td><td><span class="ok">✓</span></td><td><span data-es>También lee la batería de la tablet</span><span data-en>Also reads the tablet's battery</span></td></tr>
+    <tr><td>Windows 10 / 11</td><td><span class="ok">✓</span></td><td><span data-es>Todas las funciones</span><span data-en>Every feature</span></td></tr>
+    <tr><td>macOS 12+</td><td><span class="ok">✓</span></td><td><span data-es>Necesita permisos de Accesibilidad</span><span data-en>Needs Accessibility permission</span></td></tr>
+  </table>
+</div></section>
+
+<section id="precios"><div class="wrap">
+  <h2 class="reveal"><span data-es>Gratis de verdad. Pro si quieres más.</span><span data-en>Truly free. Pro if you want more.</span></h2>
+  <div class="price">
+    <div class="card reveal"><h3>PadDesk</h3><div class="amount"><span data-es>Gratis</span><span data-en>Free</span></div><p style="color:var(--tx2)"><span data-es>Para siempre, código abierto (MIT).</span><span data-en>Forever, open source (MIT).</span></p>
+      <ul><li><span data-es>Botones, páginas, carpetas y galería de diseños</span><span data-en>Buttons, pages, folders and design gallery</span></li><li><span data-es>La isla, widgets y temas</span><span data-en>The island, widgets and themes</span></li><li><span data-es>“Para ti”, gestos, archivos y macros</span><span data-en>“For you”, gestures, files and macros</span></li><li><span data-es>Modos automáticos, presencia y Home Assistant</span><span data-en>Automatic modes, presence and Home Assistant</span></li><li><span data-es>Trackpad y ver ventanas de tu PC</span><span data-en>Trackpad and viewing your PC's windows</span></li></ul>
+      <a class="btn ghost" href="__REPO__/releases/latest"><span data-es>Descargar</span><span data-en>Download</span></a></div>
+    <div class="card pro reveal"><h3>PadDesk Pro ⭐</h3><div class="amount">__PRICE__</div><p style="color:var(--tx2)"><span data-es>Pago único. Sostiene el proyecto gratis.</span><span data-en>One-time payment. Keeps the free project alive.</span></p>
+      <ul><li><span data-es>Pantalla extendida fluida (hasta 30 fps)</span><span data-en>Fluid extended screen (up to 30 fps)</span></li><li><span data-es>Atajos automáticos para 16 apps</span><span data-en>Automatic shortcuts for 16 apps</span></li><li><span data-es>Llevar ventanas al iPad</span><span data-en>Send windows to the iPad</span></li><li><span data-es>Copiloto de reuniones con resumen IA</span><span data-en>Meeting copilot with AI summary</span></li><li><span data-es>IA, notificaciones, perfiles por tablet y plugins de trabajo</span><span data-en>AI, notifications, per-tablet profiles and work plugins</span></li></ul>
+      <a class="btn primary" href="__BUY__"><span data-es>Obtener Pro</span><span data-en>Get Pro</span></a></div>
+  </div>
+</div></section>
+
+<section id="preguntas"><div class="wrap">
+  <h2 class="reveal" style="margin-bottom:18px"><span data-es>Preguntas frecuentes</span><span data-en>FAQ</span></h2>
+  <details><summary><span data-es>¿Mis datos salen de mi casa?</span><span data-en>Does my data leave my home?</span></summary><p><span data-es>No. La tablet habla solo con tu PC dentro de tu red. No hay nube ni cuentas, y tus claves (como la de Home Assistant) nunca llegan a la tablet.</span><span data-en>No. The tablet only talks to your PC on your network. There's no cloud and no account, and your keys (like Home Assistant's) never reach the tablet.</span></p></details>
+  <details><summary><span data-es>¿Es seguro?</span><span data-en>Is it safe?</span></summary><p><span data-es>La tablet necesita un PIN de 6 dígitos; tras 10 intentos fallidos se bloquea y tu PC te avisa. Las páginas de internet no pueden hablar con PadDesk, y la tablet solo dice “pulsé el botón 3”: lo que hace cada botón lo decides tú en tu PC.</span><span data-en>The tablet needs a 6-digit PIN; after 10 wrong tries it locks and your PC warns you. Websites can't talk to PadDesk, and the tablet only says “I pressed button 3”: what each button does is decided on your PC.</span></p></details>
+  <details><summary><span data-es>Windows dice “Windows protegió tu PC”. ¿Es un virus?</span><span data-en>Windows says “Windows protected your PC”. Is it a virus?</span></summary><p><span data-es>No: Windows muestra ese aviso con programas nuevos que no tienen una firma de pago. Toca “Más información → Ejecutar de todas formas”. El código es abierto y puedes revisarlo.</span><span data-en>No: Windows shows that warning for new programs without a paid signature. Click “More info → Run anyway”. The code is open for anyone to review.</span></p></details>
+  <details><summary><span data-es>¿Por qué no está en la App Store?</span><span data-en>Why isn't it on the App Store?</span></summary><p><span data-es>Porque así funciona en iPads viejos: la App Store ya no acepta apps para iOS 12, pero Safari en esos iPads sí puede abrir el panel.</span><span data-en>Because that's how it works on old iPads: the App Store no longer takes apps for iOS 12, but Safari on those iPads can open the panel.</span></p></details>
+  <details><summary><span data-es>¿Gasta mucha batería o red?</span><span data-en>Does it use much battery or network?</span></summary><p><span data-es>Muy poca: solo se envía lo que cambia. Y si la dejas siempre enchufada, PadDesk puede cuidar su batería con un enchufe inteligente.</span><span data-en>Very little: only changes are sent. And if it's always plugged in, PadDesk can care for its battery with a smart plug.</span></p></details>
+</div></section>
+
+<div class="final"><div class="wrap">
+  <h2 class="reveal"><span data-es>Saca esa tablet del cajón.</span><span data-en>Take that tablet out of the drawer.</span></h2>
+  <div class="cta"><a class="btn primary" href="__REPO__/releases/latest"><span data-es>Descargar PadDesk gratis</span><span data-en>Download PadDesk free</span></a><a class="btn ghost" href="__REPO__"><span data-es>Ver en GitHub</span><span data-en>View on GitHub</span></a></div>
+</div></div>
+
+<footer><div class="wrap"><span>PadDesk · MIT</span><a href="__REPO__/blob/main/docs/INSTALAR.md"><span data-es>Guía de instalación</span><span data-en>Install guide</span></a><a href="__REPO__/blob/main/SECURITY.md"><span data-es>Seguridad</span><span data-en>Security</span></a><a href="__REPO__/tree/main/community"><span data-es>Galería</span><span data-en>Gallery</span></a><a href="terminos.html"><span data-es>Términos</span><span data-en>Terms</span></a><a href="reembolsos.html"><span data-es>Reembolsos</span><span data-en>Refunds</span></a><a href="privacidad.html"><span data-es>Privacidad</span><span data-en>Privacy</span></a></div></footer>
+
+<script>
+(function () {
+  var lang = (navigator.language || 'es').slice(0, 2) === 'es' ? 'es' : 'en';
+  try { lang = localStorage.getItem('paddesk.demoLang') || lang; } catch (e) {}
+  function set(l) { lang = l; document.documentElement.lang = l; document.getElementById('lang').textContent = l === 'es' ? 'EN' : 'ES'; try { localStorage.setItem('paddesk.demoLang', l); } catch (e) {} }
+  set(lang);
+  document.getElementById('lang').onclick = function () { set(lang === 'es' ? 'en' : 'es'); var f = document.getElementById('frame'); if (f.contentWindow) f.contentWindow.location.reload(); };
+  var frame = document.getElementById('frame'), screen = frame.parentNode;
+  function fit() { frame.style.transform = 'scale(' + (screen.clientWidth / 1024) + ')'; }
+  window.addEventListener('resize', fit); fit();
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .15 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+ "id": "sencillo",
+ "icon": "👵",
+ "author": "PadDesk",
+ "name": {
+  "es": "Sencillo (botones grandes)",
+  "en": "Simple (big buttons)"
+ },
+ "description": {
+  "es": "Pocos botones grandes y claros, ideal para personas mayores o niños.",
+  "en": "A few big, clear buttons, great for older people or kids."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Sencillo (botones grandes)",
+   "en": "Simple (big buttons)"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Navegador",
+     "en": "Browser"
+    },
+    "icon": "🌐",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "open",
+     "target": "https://www.google.com"
+    }
+   },
+   {
+    "label": {
+     "es": "Correo",
+     "en": "Email"
+    },
+    "icon": "✉️",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "open",
+     "target": "mailto:"
+    }
+   },
+   {
+    "label": {
+     "es": "Videollamada",
+     "en": "Video call"
+    },
+    "icon": "📹",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "open",
+     "target": "https://meet.google.com"
+    }
+   },
+   {
+    "label": {
+     "es": "Más volumen",
+     "en": "Louder"
+    },
+    "icon": "🔊",
+    "color": "#e08a2e",
+    "action": {
+     "type": "media",
+     "key": "vol_up"
+    }
+   },
+   {
+    "label": {
+     "es": "Menos volumen",
+     "en": "Quieter"
+    },
+    "icon": "🔉",
+    "color": "#e08a2e",
+    "action": {
+     "type": "media",
+     "key": "vol_down"
+    }
+   },
+   {
+    "label": {
+     "es": "Silencio",
+     "en": "Mute"
+    },
+    "icon": "🔇",
+    "color": "#5d6b82",
+    "action": {
+     "type": "mute_toggle"
+    }
+   }
+  ]
+ }
+}

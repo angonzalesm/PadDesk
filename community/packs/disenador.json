@@ -1,0 +1,122 @@
+{
+ "id": "disenador",
+ "icon": "🎨",
+ "author": "PadDesk",
+ "name": {
+  "es": "Diseño",
+  "en": "Design"
+ },
+ "description": {
+  "es": "Herramientas de Figma y Photoshop a un toque.",
+  "en": "Figma and Photoshop tools one tap away."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Diseño",
+   "en": "Design"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Mover",
+     "en": "Move"
+    },
+    "icon": "✥",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "v"
+    }
+   },
+   {
+    "label": {
+     "es": "Marco",
+     "en": "Frame"
+    },
+    "icon": "#",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "keys",
+     "keys": "f"
+    }
+   },
+   {
+    "label": {
+     "es": "Texto",
+     "en": "Text"
+    },
+    "icon": "T",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "keys",
+     "keys": "t"
+    }
+   },
+   {
+    "label": {
+     "es": "Pincel",
+     "en": "Brush"
+    },
+    "icon": "🖌️",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "b"
+    }
+   },
+   {
+    "label": {
+     "es": "Agrupar",
+     "en": "Group"
+    },
+    "icon": "▣",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "mod+g"
+    }
+   },
+   {
+    "label": {
+     "es": "Deshacer",
+     "en": "Undo"
+    },
+    "icon": "↩️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+z"
+    }
+   },
+   {
+    "label": {
+     "es": "Rehacer",
+     "en": "Redo"
+    },
+    "icon": "↪️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+z"
+    }
+   },
+   {
+    "label": {
+     "es": "Ajustar vista",
+     "en": "Zoom fit"
+    },
+    "icon": "🔍",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "shift+1"
+    }
+   }
+  ],
+  "apps": [
+   "figma",
+   "photoshop"
+  ]
+ }
+}

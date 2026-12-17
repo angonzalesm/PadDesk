@@ -1,0 +1,104 @@
+{
+ "id": "musica",
+ "icon": "🎵",
+ "author": "PadDesk",
+ "name": {
+  "es": "Música",
+  "en": "Music"
+ },
+ "description": {
+  "es": "Control de música y volumen de toda la PC.",
+  "en": "Music and volume control for the whole computer."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Música",
+   "en": "Music"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Anterior",
+     "en": "Previous"
+    },
+    "icon": "⏮️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "media",
+     "key": "prev"
+    }
+   },
+   {
+    "label": {
+     "es": "Reproducir",
+     "en": "Play"
+    },
+    "icon": "⏯️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "media",
+     "key": "play_pause"
+    }
+   },
+   {
+    "label": {
+     "es": "Siguiente",
+     "en": "Next"
+    },
+    "icon": "⏭️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "media",
+     "key": "next"
+    }
+   },
+   {
+    "label": {
+     "es": "Subir",
+     "en": "Louder"
+    },
+    "icon": "🔊",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "media",
+     "key": "vol_up"
+    }
+   },
+   {
+    "label": {
+     "es": "Bajar",
+     "en": "Quieter"
+    },
+    "icon": "🔉",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "media",
+     "key": "vol_down"
+    }
+   },
+   {
+    "label": {
+     "es": "Silenciar",
+     "en": "Mute"
+    },
+    "icon": "🔇",
+    "color": "#5d6b82",
+    "action": {
+     "type": "mute_toggle"
+    }
+   },
+   {
+    "label": {
+     "es": "Salida de audio",
+     "en": "Audio output"
+    },
+    "icon": "🎧",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "output_next"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+  "icon": "🌐",
+  "name": {
+    "es": "Navegador",
+    "en": "Browser"
+  },
+  "description": {
+    "es": "Pestañas e historial en Chrome, Edge o Firefox.",
+    "en": "Tabs and history in Chrome, Edge or Firefox."
+  },
+  "page": {
+    "name": {
+      "es": "Navegador",
+      "en": "Browser"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Nueva pestaña",
+          "en": "New tab"
+        },
+        "icon": "➕",
+        "color": "#0ea5e9",
+        "action": {
+          "type": "keys",
+          "keys": "mod+t"
+        }
+      },
+      {
+        "label": {
+          "es": "Cerrar pestaña",
+          "en": "Close tab"
+        },
+        "icon": "✖️",
+        "color": "#d64545",
+        "action": {
+          "type": "keys",
+          "keys": "mod+w"
+        }
+      },
+      {
+        "label": {
+          "es": "Reabrir",
+          "en": "Reopen tab"
+        },
+        "icon": "↩️",
+        "color": "#7c4dce",
+        "action": {
+          "type": "keys",
+          "keys": "mod+shift+t"
+        }
+      },
+      {
+        "label": {
+          "es": "Siguiente",
+          "en": "Next tab"
+        },
+        "icon": "➡️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "mod+tab"
+        }
+      },
+      {
+        "label": {
+          "es": "Anterior",
+          "en": "Prev tab"
+        },
+        "icon": "⬅️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "mod+shift+tab"
+        }
+      },
+      {
+        "label": {
+          "es": "Recargar",
+          "en": "Reload"
+        },
+        "icon": "🔄",
+        "color": "#2f9e6e",
+        "action": {
+          "type": "keys",
+          "keys": "mod+r"
+        }
+      },
+      {
+        "label": {
+          "es": "Barra dirección",
+          "en": "Address bar"
+        },
+        "icon": "🔍",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "mod+l"
+        }
+      }
+    ],
+    "apps": [
+      "chrome",
+      "msedge",
+      "firefox",
+      "safari",
+      "brave",
+      "google chrome"
+    ]
+  },
+  "id": "browser"
+}

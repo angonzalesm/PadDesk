@@ -1,0 +1,111 @@
+{
+ "id": "presentaciones",
+ "icon": "📽️",
+ "author": "PadDesk",
+ "name": {
+  "es": "Presentaciones",
+  "en": "Presentations"
+ },
+ "description": {
+  "es": "Control remoto de PowerPoint: empezar, avanzar, pantalla negra.",
+  "en": "PowerPoint remote: start, advance, black screen."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Presentaciones",
+   "en": "Presentations"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Empezar",
+     "en": "Start"
+    },
+    "icon": "▶️",
+    "color": "#e08a2e",
+    "action": {
+     "type": "keys",
+     "keys": "f5"
+    }
+   },
+   {
+    "label": {
+     "es": "Desde aquí",
+     "en": "From here"
+    },
+    "icon": "⏯️",
+    "color": "#e08a2e",
+    "action": {
+     "type": "keys",
+     "keys": "shift+f5"
+    }
+   },
+   {
+    "label": {
+     "es": "Anterior",
+     "en": "Previous"
+    },
+    "icon": "⬅️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "left"
+    }
+   },
+   {
+    "label": {
+     "es": "Siguiente",
+     "en": "Next"
+    },
+    "icon": "➡️",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "right"
+    }
+   },
+   {
+    "label": {
+     "es": "Pantalla negra",
+     "en": "Black"
+    },
+    "icon": "⬛",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "b"
+    }
+   },
+   {
+    "label": {
+     "es": "Pantalla blanca",
+     "en": "White"
+    },
+    "icon": "⬜",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "w"
+    }
+   },
+   {
+    "label": {
+     "es": "Terminar",
+     "en": "End"
+    },
+    "icon": "⏹️",
+    "color": "#d64545",
+    "action": {
+     "type": "keys",
+     "keys": "esc"
+    }
+   }
+  ],
+  "apps": [
+   "powerpnt",
+   "microsoft powerpoint",
+   "keynote"
+  ]
+ }
+}

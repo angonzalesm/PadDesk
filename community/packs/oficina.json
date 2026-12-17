@@ -1,0 +1,115 @@
+{
+ "id": "oficina",
+ "icon": "🏢",
+ "author": "PadDesk",
+ "name": {
+  "es": "Oficina",
+  "en": "Office"
+ },
+ "description": {
+  "es": "Lo esencial del día: copiar, pegar, capturas, escritorio, bloquear y silenciar.",
+  "en": "Daily essentials: copy, paste, screenshots, desktop, lock and mute."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Oficina",
+   "en": "Office"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Copiar",
+     "en": "Copy"
+    },
+    "icon": "📄",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+c"
+    }
+   },
+   {
+    "label": {
+     "es": "Pegar",
+     "en": "Paste"
+    },
+    "icon": "📋",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+v"
+    }
+   },
+   {
+    "label": {
+     "es": "Deshacer",
+     "en": "Undo"
+    },
+    "icon": "↩️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+z"
+    }
+   },
+   {
+    "label": {
+     "es": "Captura",
+     "en": "Screenshot"
+    },
+    "icon": "📸",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "win+shift+s"
+    }
+   },
+   {
+    "label": {
+     "es": "Escritorio",
+     "en": "Desktop"
+    },
+    "icon": "🖥️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "win+d"
+    }
+   },
+   {
+    "label": {
+     "es": "Micrófono",
+     "en": "Mic"
+    },
+    "icon": "🎙️",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "mic_toggle"
+    }
+   },
+   {
+    "label": {
+     "es": "No molestar",
+     "en": "Do Not Disturb"
+    },
+    "icon": "🌙",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "dnd_toggle"
+    }
+   },
+   {
+    "label": {
+     "es": "Bloquear",
+     "en": "Lock"
+    },
+    "icon": "🔒",
+    "color": "#d64545",
+    "action": {
+     "type": "lock"
+    }
+   }
+  ]
+ }
+}

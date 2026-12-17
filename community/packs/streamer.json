@@ -1,0 +1,120 @@
+{
+ "id": "streamer",
+ "icon": "🎥",
+ "author": "PadDesk",
+ "name": {
+  "es": "Streaming",
+  "en": "Streaming"
+ },
+ "description": {
+  "es": "OBS, audio y chat: grabar, transmitir, escenas y silencio.",
+  "en": "OBS, audio and chat: record, stream, scenes and mute."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Streaming",
+   "en": "Streaming"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Grabar",
+     "en": "Record"
+    },
+    "icon": "⏺️",
+    "color": "#d64545",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+r"
+    }
+   },
+   {
+    "label": {
+     "es": "En vivo",
+     "en": "Go live"
+    },
+    "icon": "📡",
+    "color": "#d64545",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+s"
+    }
+   },
+   {
+    "label": {
+     "es": "Escena 1",
+     "en": "Scene 1"
+    },
+    "icon": "1️⃣",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+1"
+    }
+   },
+   {
+    "label": {
+     "es": "Escena 2",
+     "en": "Scene 2"
+    },
+    "icon": "2️⃣",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+2"
+    }
+   },
+   {
+    "label": {
+     "es": "Escena 3",
+     "en": "Scene 3"
+    },
+    "icon": "3️⃣",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+3"
+    }
+   },
+   {
+    "label": {
+     "es": "Micrófono",
+     "en": "Mic"
+    },
+    "icon": "🎙️",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "mic_toggle"
+    }
+   },
+   {
+    "label": {
+     "es": "Silenciar PC",
+     "en": "Mute PC"
+    },
+    "icon": "🔇",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "mute_toggle"
+    }
+   },
+   {
+    "label": {
+     "es": "Música",
+     "en": "Music"
+    },
+    "icon": "⏯️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "media",
+     "key": "play_pause"
+    }
+   }
+  ],
+  "apps": [
+   "obs64",
+   "obs"
+  ]
+ }
+}

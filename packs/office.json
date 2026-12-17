@@ -1,0 +1,113 @@
+{
+  "icon": "📝",
+  "name": {
+    "es": "Productividad",
+    "en": "Productivity"
+  },
+  "description": {
+    "es": "Atajos universales: copiar, pegar, deshacer, rehacer, guardar, buscar, imprimir.",
+    "en": "Universal shortcuts: copy, paste, undo, redo, save, find, print."
+  },
+  "page": {
+    "name": {
+      "es": "Productividad",
+      "en": "Productivity"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Copiar",
+          "en": "Copy"
+        },
+        "icon": "📄",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "mod+c"
+        }
+      },
+      {
+        "label": {
+          "es": "Pegar",
+          "en": "Paste"
+        },
+        "icon": "📋",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "mod+v"
+        }
+      },
+      {
+        "label": {
+          "es": "Deshacer",
+          "en": "Undo"
+        },
+        "icon": "↩️",
+        "color": "#7c4dce",
+        "action": {
+          "type": "keys",
+          "keys": "mod+z"
+        }
+      },
+      {
+        "label": {
+          "es": "Rehacer",
+          "en": "Redo"
+        },
+        "icon": "↪️",
+        "color": "#7c4dce",
+        "action": {
+          "type": "keys",
+          "keys": "mod+y"
+        }
+      },
+      {
+        "label": {
+          "es": "Guardar",
+          "en": "Save"
+        },
+        "icon": "💾",
+        "color": "#2f9e6e",
+        "action": {
+          "type": "keys",
+          "keys": "mod+s"
+        }
+      },
+      {
+        "label": {
+          "es": "Buscar",
+          "en": "Find"
+        },
+        "icon": "🔍",
+        "color": "#0ea5e9",
+        "action": {
+          "type": "keys",
+          "keys": "mod+f"
+        }
+      },
+      {
+        "label": {
+          "es": "Imprimir",
+          "en": "Print"
+        },
+        "icon": "🖨️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "mod+p"
+        }
+      }
+    ],
+    "apps": [
+      "excel",
+      "winword",
+      "powerpnt",
+      "outlook",
+      "microsoft excel",
+      "microsoft word",
+      "microsoft powerpoint"
+    ]
+  },
+  "id": "office"
+}

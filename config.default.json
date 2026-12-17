@@ -1,0 +1,85 @@
+{
+  "version": 3,
+  "title": "PadDesk",
+  "pin": "1234",
+  "port": 8787,
+  "theme": {
+    "mode": "dark",
+    "accent": "#4f8cff",
+    "ambientMinutes": 10,
+    "keySize": "m",
+    "keepAwake": true,
+    "language": "auto",
+    "night": {
+      "on": false,
+      "from": "22:00",
+      "to": "06:30",
+      "dim": 0.55
+    }
+  },
+  "widgets": [
+    {
+      "type": "clock",
+      "on": true
+    },
+    {
+      "type": "media",
+      "on": true
+    },
+    {
+      "type": "calendar",
+      "on": true,
+      "source": "outlook",
+      "icsUrl": "",
+      "days": 2
+    },
+    {
+      "type": "weather",
+      "on": true,
+      "city": "Huancayo",
+      "lat": -12.0651,
+      "lon": -75.2049
+    },
+    {
+      "type": "system",
+      "on": true
+    },
+    {
+      "type": "mixer",
+      "on": true,
+      "apps": true
+    },
+    {
+      "type": "powerbi",
+      "on": false,
+      "auth": "azcli",
+      "clientId": "",
+      "tenant": "organizations",
+      "datasets": []
+    },
+    {
+      "type": "pomodoro",
+      "on": true,
+      "work": 25,
+      "break": 5
+    },
+    {
+      "type": "disks",
+      "on": false
+    },
+    {
+      "type": "procs",
+      "on": false
+    }
+  ],
+  "starterPacks": [
+    "daily",
+    "teams",
+    "audio",
+    "windows",
+    "mac"
+  ],
+  "pages": [],
+  "updateRepo": "angonzalesm/PadDesk",
+  "communityUrl": "https://raw.githubusercontent.com/angonzalesm/PadDesk/main/community/index.json"
+}

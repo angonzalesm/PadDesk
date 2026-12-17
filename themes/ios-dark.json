@@ -1,0 +1,20 @@
+{
+  "id": "ios-dark",
+  "name": {
+    "es": "Medianoche iOS",
+    "en": "iOS Midnight"
+  },
+  "author": "PadDesk",
+  "preview": [
+    "#0f172a",
+    "#14b8a6",
+    "#8b5cf6"
+  ],
+  "theme": {
+    "mode": "dark",
+    "accent": "#0a84ff",
+    "wallpaper": "aurora",
+    "keyStyle": "ios",
+    "glass": true
+  }
+}

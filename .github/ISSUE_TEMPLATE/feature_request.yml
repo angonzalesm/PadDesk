@@ -1,0 +1,14 @@
+name: 💡 Idea / Feature request
+description: Suggest a widget, action or pack / Sugiere un widget, acción o pack
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like? / ¿Qué te gustaría?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful? / ¿Para qué te sirve?

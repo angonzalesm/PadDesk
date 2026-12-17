@@ -1,0 +1,117 @@
+{
+ "id": "estudiante",
+ "icon": "🎓",
+ "author": "PadDesk",
+ "name": {
+  "es": "Estudio",
+  "en": "Study"
+ },
+ "description": {
+  "es": "Concentración, notas, búsquedas y música para estudiar.",
+  "en": "Focus, notes, search and study music."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Estudio",
+   "en": "Study"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "No molestar",
+     "en": "Do Not Disturb"
+    },
+    "icon": "🌙",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "dnd_toggle"
+    }
+   },
+   {
+    "label": {
+     "es": "Nueva pestaña",
+     "en": "New tab"
+    },
+    "icon": "➕",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+t"
+    }
+   },
+   {
+    "label": {
+     "es": "Buscar",
+     "en": "Search"
+    },
+    "icon": "🔍",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+l"
+    }
+   },
+   {
+    "label": {
+     "es": "Captura",
+     "en": "Screenshot"
+    },
+    "icon": "📸",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "win+shift+s"
+    }
+   },
+   {
+    "label": {
+     "es": "Copiar",
+     "en": "Copy"
+    },
+    "icon": "📄",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+c"
+    }
+   },
+   {
+    "label": {
+     "es": "Pegar",
+     "en": "Paste"
+    },
+    "icon": "📋",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+v"
+    }
+   },
+   {
+    "label": {
+     "es": "Música",
+     "en": "Music"
+    },
+    "icon": "⏯️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "media",
+     "key": "play_pause"
+    }
+   },
+   {
+    "label": {
+     "es": "Siguiente",
+     "en": "Next"
+    },
+    "icon": "⏭️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "media",
+     "key": "next"
+    }
+   }
+  ]
+ }
+}

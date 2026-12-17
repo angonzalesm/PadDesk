@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "obs",
+      "icon": "🎬",
+      "name": {
+        "es": "OBS Studio",
+        "en": "OBS Studio"
+      },
+      "description": {
+        "es": "Grabar, transmitir y cambiar escenas. Asigna estos atajos en OBS → Ajustes → Atajos.",
+        "en": "Record, stream and switch scenes. Assign these hotkeys in OBS → Settings → Hotkeys."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/obs.json"
+    },
+    {
+      "id": "zoom",
+      "icon": "📹",
+      "name": {
+        "es": "Zoom",
+        "en": "Zoom"
+      },
+      "description": {
+        "es": "Atajos de reuniones de Zoom (Windows: Alt; Mac: ⌘).",
+        "en": "Zoom meeting shortcuts (Windows: Alt; Mac: ⌘)."
+      },
+      "author": "PadDesk",
+      "platforms": [
+        "windows"
+      ],
+      "url": "packs/zoom.json"
+    },
+    {
+      "id": "oficina",
+      "icon": "🏢",
+      "name": {
+        "es": "Oficina",
+        "en": "Office"
+      },
+      "description": {
+        "es": "Lo esencial del día: copiar, pegar, capturas, escritorio, bloquear y silenciar.",
+        "en": "Daily essentials: copy, paste, screenshots, desktop, lock and mute."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/oficina.json"
+    },
+    {
+      "id": "contador",
+      "icon": "🧮",
+      "name": {
+        "es": "Contabilidad y Excel",
+        "en": "Accounting & Excel"
+      },
+      "description": {
+        "es": "Filtros, sumas, formatos de número y tablas dinámicas.",
+        "en": "Filters, sums, number formats and pivot tables."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/contador.json"
+    },
+    {
+      "id": "programador",
+      "icon": "💻",
+      "name": {
+        "es": "Programación",
+        "en": "Coding"
+      },
+      "description": {
+        "es": "VS Code, terminal y Git sin buscar atajos.",
+        "en": "VS Code, terminal and Git without hunting for shortcuts."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/programador.json"
+    },
+    {
+      "id": "streamer",
+      "icon": "🎥",
+      "name": {
+        "es": "Streaming",
+        "en": "Streaming"
+      },
+      "description": {
+        "es": "OBS, audio y chat: grabar, transmitir, escenas y silencio.",
+        "en": "OBS, audio and chat: record, stream, scenes and mute."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/streamer.json"
+    },
+    {
+      "id": "estudiante",
+      "icon": "🎓",
+      "name": {
+        "es": "Estudio",
+        "en": "Study"
+      },
+      "description": {
+        "es": "Concentración, notas, búsquedas y música para estudiar.",
+        "en": "Focus, notes, search and study music."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/estudiante.json"
+    },
+    {
+      "id": "disenador",
+      "icon": "🎨",
+      "name": {
+        "es": "Diseño",
+        "en": "Design"
+      },
+      "description": {
+        "es": "Herramientas de Figma y Photoshop a un toque.",
+        "en": "Figma and Photoshop tools one tap away."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/disenador.json"
+    },
+    {
+      "id": "teletrabajo",
+      "icon": "💬",
+      "name": {
+        "es": "Teletrabajo",
+        "en": "Remote work"
+      },
+      "description": {
+        "es": "Reuniones de Teams: micrófono, cámara, mano, compartir y salir.",
+        "en": "Teams meetings: mic, camera, hand, share and leave."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/teletrabajo.json"
+    },
+    {
+      "id": "musica",
+      "icon": "🎵",
+      "name": {
+        "es": "Música",
+        "en": "Music"
+      },
+      "description": {
+        "es": "Control de música y volumen de toda la PC.",
+        "en": "Music and volume control for the whole computer."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/musica.json"
+    },
+    {
+      "id": "video",
+      "icon": "🎬",
+      "name": {
+        "es": "Edición de video",
+        "en": "Video editing"
+      },
+      "description": {
+        "es": "Cortar, reproducir y moverte por la línea de tiempo (Premiere y DaVinci).",
+        "en": "Cut, play and move along the timeline (Premiere and DaVinci)."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/video.json"
+    },
+    {
+      "id": "presentaciones",
+      "icon": "📽️",
+      "name": {
+        "es": "Presentaciones",
+        "en": "Presentations"
+      },
+      "description": {
+        "es": "Control remoto de PowerPoint: empezar, avanzar, pantalla negra.",
+        "en": "PowerPoint remote: start, advance, black screen."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/presentaciones.json"
+    },
+    {
+      "id": "escritura",
+      "icon": "✍️",
+      "name": {
+        "es": "Escritura",
+        "en": "Writing"
+      },
+      "description": {
+        "es": "Formato rápido para Word y documentos.",
+        "en": "Quick formatting for Word and documents."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/escritura.json"
+    },
+    {
+      "id": "gamer",
+      "icon": "🎮",
+      "name": {
+        "es": "Gaming",
+        "en": "Gaming"
+      },
+      "description": {
+        "es": "Discord, barra de juegos de Windows y capturas.",
+        "en": "Discord, Windows Game Bar and captures."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/gamer.json"
+    },
+    {
+      "id": "sencillo",
+      "icon": "👵",
+      "name": {
+        "es": "Sencillo (botones grandes)",
+        "en": "Simple (big buttons)"
+      },
+      "description": {
+        "es": "Pocos botones grandes y claros, ideal para personas mayores o niños.",
+        "en": "A few big, clear buttons, great for older people or kids."
+      },
+      "author": "PadDesk",
+      "platforms": null,
+      "url": "packs/sencillo.json"
+    }
+  ],
+  "themes": [
+    {
+      "id": "neon",
+      "name": {
+        "es": "Neón",
+        "en": "Neon"
+      },
+      "author": "PadDesk",
+      "url": "themes/neon.json",
+      "preview": [
+        "#0b0014",
+        "#f0abfc",
+        "#22d3ee"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "icon": "💬",
+  "name": {
+    "es": "Microsoft Teams",
+    "en": "Microsoft Teams"
+  },
+  "description": {
+    "es": "Reuniones: micrófono, cámara, levantar la mano, compartir y salir. Teams debe estar en primer plano.",
+    "en": "Meetings: mic, camera, raise hand, share and leave. Teams must be in the foreground."
+  },
+  "page": {
+    "name": {
+      "es": "Teams",
+      "en": "Teams"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Micrófono",
+          "en": "Mic"
+        },
+        "icon": "🎙️",
+        "color": "#5b5fc7",
+        "action": {
+          "type": "keys",
+          "keys": "mod+shift+m"
+        }
+      },
+      {
+        "label": {
+          "es": "Cámara",
+          "en": "Camera"
+        },
+        "icon": "📷",
+        "color": "#5b5fc7",
+        "action": {
+          "type": "keys",
+          "keys": "mod+shift+o"
+        }
+      },
+      {
+        "label": {
+          "es": "Levantar mano",
+          "en": "Raise hand"
+        },
+        "icon": "✋",
+        "color": "#e0a800",
+        "action": {
+          "type": "keys",
+          "keys": "mod+shift+k"
+        }
+      },
+      {
+        "label": {
+          "es": "Compartir",
+          "en": "Share"
+        },
+        "icon": "🖥️",
+        "color": "#2f9e6e",
+        "action": {
+          "type": "keys",
+          "keys": "mod+shift+e"
+        }
+      },
+      {
+        "label": {
+          "es": "Salir",
+          "en": "Leave"
+        },
+        "icon": "📵",
+        "color": "#d64545",
+        "action": {
+          "type": "keys",
+          "keys": "mod+shift+h"
+        }
+      },
+      {
+        "label": {
+          "es": "Abrir Teams",
+          "en": "Open Teams"
+        },
+        "icon": "💬",
+        "color": "#4b53bc",
+        "action": {
+          "type": "open",
+          "target": "msteams:"
+        }
+      }
+    ],
+    "apps": [
+      "ms-teams",
+      "teams",
+      "microsoft teams"
+    ]
+  },
+  "id": "teams"
+}

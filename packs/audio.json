@@ -1,0 +1,122 @@
+{
+  "icon": "🎚️",
+  "name": {
+    "es": "Música y audio",
+    "en": "Music & audio"
+  },
+  "description": {
+    "es": "Reproducción y volumen. Incluye botones con estado real: silenciar micrófono y sonido de Windows.",
+    "en": "Playback and volume, plus live-state buttons to mute the Windows microphone and output."
+  },
+  "page": {
+    "name": {
+      "es": "Audio",
+      "en": "Audio"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Anterior",
+          "en": "Previous"
+        },
+        "icon": "⏮️",
+        "color": "#1db954",
+        "action": {
+          "type": "media",
+          "key": "prev"
+        }
+      },
+      {
+        "label": {
+          "es": "Play / Pausa",
+          "en": "Play / Pause"
+        },
+        "icon": "⏯️",
+        "color": "#1db954",
+        "action": {
+          "type": "media",
+          "key": "play_pause"
+        }
+      },
+      {
+        "label": {
+          "es": "Siguiente",
+          "en": "Next"
+        },
+        "icon": "⏭️",
+        "color": "#1db954",
+        "action": {
+          "type": "media",
+          "key": "next"
+        }
+      },
+      {
+        "label": {
+          "es": "Volumen −",
+          "en": "Volume −"
+        },
+        "icon": "🔉",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "media",
+          "key": "vol_down",
+          "repeat": 3
+        }
+      },
+      {
+        "label": {
+          "es": "Volumen +",
+          "en": "Volume +"
+        },
+        "icon": "🔊",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "media",
+          "key": "vol_up",
+          "repeat": 3
+        }
+      },
+      {
+        "label": {
+          "es": "Micrófono",
+          "en": "Microphone"
+        },
+        "icon": "🎙️",
+        "color": "#d6336c",
+        "action": {
+          "type": "mic_toggle"
+        },
+        "state": "mic"
+      },
+      {
+        "label": {
+          "es": "Silenciar PC",
+          "en": "Mute PC"
+        },
+        "icon": "🔇",
+        "color": "#8b2c3b",
+        "action": {
+          "type": "mute_toggle"
+        },
+        "state": "output"
+      },
+      {
+        "label": {
+          "es": "Spotify",
+          "en": "Spotify"
+        },
+        "icon": "🎧",
+        "color": "#1f2937",
+        "action": {
+          "type": "open",
+          "target": "spotify:"
+        }
+      }
+    ],
+    "apps": [
+      "spotify",
+      "music"
+    ]
+  },
+  "id": "audio"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "meadow",
+  "name": {
+    "es": "Pradera",
+    "en": "Meadow"
+  },
+  "author": "PadDesk",
+  "preview": [
+    "#14532d",
+    "#22c55e",
+    "#0d9488"
+  ],
+  "theme": {
+    "mode": "dark",
+    "accent": "#22c55e",
+    "wallpaper": "meadow",
+    "keyStyle": "ios",
+    "glass": true
+  }
+}

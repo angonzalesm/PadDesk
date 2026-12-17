@@ -1,0 +1,122 @@
+{
+ "id": "contador",
+ "icon": "🧮",
+ "author": "PadDesk",
+ "name": {
+  "es": "Contabilidad y Excel",
+  "en": "Accounting & Excel"
+ },
+ "description": {
+  "es": "Filtros, sumas, formatos de número y tablas dinámicas.",
+  "en": "Filters, sums, number formats and pivot tables."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Contabilidad y Excel",
+   "en": "Accounting & Excel"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Filtro",
+     "en": "Filter"
+    },
+    "icon": "🔽",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+l"
+    }
+   },
+   {
+    "label": {
+     "es": "Autosuma",
+     "en": "AutoSum"
+    },
+    "icon": "Σ",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "alt+="
+    }
+   },
+   {
+    "label": {
+     "es": "Formato moneda",
+     "en": "Currency"
+    },
+    "icon": "💲",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+4"
+    }
+   },
+   {
+    "label": {
+     "es": "Formato %",
+     "en": "Percent"
+    },
+    "icon": "％",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+5"
+    }
+   },
+   {
+    "label": {
+     "es": "Tabla",
+     "en": "Table"
+    },
+    "icon": "▦",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "mod+t"
+    }
+   },
+   {
+    "label": {
+     "es": "Pegar valores",
+     "en": "Paste values"
+    },
+    "icon": "📋",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "mod+alt+v"
+    }
+   },
+   {
+    "label": {
+     "es": "Hoy",
+     "en": "Today"
+    },
+    "icon": "📅",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "mod+;"
+    }
+   },
+   {
+    "label": {
+     "es": "Guardar",
+     "en": "Save"
+    },
+    "icon": "💾",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+s"
+    }
+   }
+  ],
+  "apps": [
+   "excel",
+   "microsoft excel"
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "mac",
+  "icon": "🍎",
+  "platforms": [
+    "mac"
+  ],
+  "name": {
+    "es": "Mac",
+    "en": "Mac"
+  },
+  "description": {
+    "es": "Mission Control, Spotlight, capturas, emojis, forzar salida y bloqueo.",
+    "en": "Mission Control, Spotlight, screenshots, emoji, force quit and lock."
+  },
+  "page": {
+    "name": {
+      "es": "Mac",
+      "en": "Mac"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Mission Control",
+          "en": "Mission Control"
+        },
+        "icon": "🗂️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+up"
+        }
+      },
+      {
+        "label": {
+          "es": "Spotlight",
+          "en": "Spotlight"
+        },
+        "icon": "🔍",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "cmd+space"
+        }
+      },
+      {
+        "label": {
+          "es": "Captura",
+          "en": "Screenshot"
+        },
+        "icon": "📸",
+        "color": "#2f9e6e",
+        "action": {
+          "type": "keys",
+          "keys": "cmd+shift+5"
+        }
+      },
+      {
+        "label": {
+          "es": "Emojis",
+          "en": "Emoji"
+        },
+        "icon": "😀",
+        "color": "#e0a800",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+cmd+space"
+        }
+      },
+      {
+        "label": {
+          "es": "Escritorio",
+          "en": "Desktop"
+        },
+        "icon": "🖥️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "f11"
+        }
+      },
+      {
+        "label": {
+          "es": "Forzar salida",
+          "en": "Force quit"
+        },
+        "icon": "⛔",
+        "color": "#d64545",
+        "action": {
+          "type": "keys",
+          "keys": "cmd+alt+esc"
+        }
+      },
+      {
+        "label": {
+          "es": "Atajos",
+          "en": "Shortcuts"
+        },
+        "icon": "🧩",
+        "color": "#7c4dce",
+        "action": {
+          "type": "open",
+          "target": "Shortcuts"
+        }
+      },
+      {
+        "label": {
+          "es": "Bloquear",
+          "en": "Lock"
+        },
+        "icon": "🔒",
+        "color": "#8b2c3b",
+        "action": {
+          "type": "lock"
+        }
+      }
+    ]
+  }
+}

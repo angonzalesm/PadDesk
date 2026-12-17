@@ -1,0 +1,115 @@
+{
+  "id": "daily",
+  "icon": "☀️",
+  "name": {
+    "es": "Día a día",
+    "en": "Everyday"
+  },
+  "description": {
+    "es": "Salida de audio, No molestar, brillo, micrófono y portapapeles. Funciona en Windows y Mac.",
+    "en": "Audio output, Do Not Disturb, brightness, microphone and paste. Works on Windows and Mac."
+  },
+  "page": {
+    "name": {
+      "es": "Día a día",
+      "en": "Everyday"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Salida audio",
+          "en": "Audio output"
+        },
+        "icon": "🎧",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "output_next"
+        }
+      },
+      {
+        "label": {
+          "es": "No molestar",
+          "en": "Do Not Disturb"
+        },
+        "icon": "🌙",
+        "color": "#7c4dce",
+        "action": {
+          "type": "dnd_toggle"
+        },
+        "state": "dnd"
+      },
+      {
+        "label": {
+          "es": "Micrófono",
+          "en": "Microphone"
+        },
+        "icon": "🎙️",
+        "color": "#d6336c",
+        "action": {
+          "type": "mic_toggle"
+        },
+        "state": "mic"
+      },
+      {
+        "label": {
+          "es": "Silencio",
+          "en": "Mute"
+        },
+        "icon": "🔇",
+        "color": "#8b2c3b",
+        "action": {
+          "type": "mute_toggle"
+        },
+        "state": "output"
+      },
+      {
+        "label": {
+          "es": "Brillo +",
+          "en": "Brightness +"
+        },
+        "icon": "☀️",
+        "color": "#e0a800",
+        "action": {
+          "type": "brightness",
+          "delta": 10
+        }
+      },
+      {
+        "label": {
+          "es": "Brillo −",
+          "en": "Brightness −"
+        },
+        "icon": "🔅",
+        "color": "#c27c0e",
+        "action": {
+          "type": "brightness",
+          "delta": -10
+        }
+      },
+      {
+        "label": {
+          "es": "Copiar",
+          "en": "Copy"
+        },
+        "icon": "📄",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "mod+c"
+        }
+      },
+      {
+        "label": {
+          "es": "Pegar",
+          "en": "Paste"
+        },
+        "icon": "📋",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "mod+v"
+        }
+      }
+    ]
+  }
+}

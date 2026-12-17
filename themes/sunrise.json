@@ -1,0 +1,20 @@
+{
+  "id": "sunrise",
+  "name": {
+    "es": "Amanecer",
+    "en": "Sunrise"
+  },
+  "author": "PadDesk",
+  "preview": [
+    "#fde68a",
+    "#fda4af",
+    "#c084fc"
+  ],
+  "theme": {
+    "mode": "light",
+    "accent": "#ff6b6b",
+    "wallpaper": "sunrise",
+    "keyStyle": "ios",
+    "glass": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "paper",
+  "name": {
+    "es": "Papel",
+    "en": "Paper"
+  },
+  "author": "PadDesk",
+  "preview": [
+    "#eceff5",
+    "#ffffff",
+    "#2563eb"
+  ],
+  "theme": {
+    "mode": "light",
+    "accent": "#2563eb",
+    "wallpaper": "none",
+    "keyStyle": "tile",
+    "glass": false
+  }
+}

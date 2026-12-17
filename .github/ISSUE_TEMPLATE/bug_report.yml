@@ -1,0 +1,28 @@
+name: 🐞 Bug report / Reportar un error
+description: Something doesn't work / Algo no funciona
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / ¿Qué pasó?
+      description: Steps to reproduce and what you expected / Pasos para reproducirlo y qué esperabas
+    validations:
+      required: true
+  - type: input
+    id: tablet
+    attributes:
+      label: Tablet & browser / Tablet y navegador
+      placeholder: "iPad Air 1, iOS 12.5.7, Safari (Home Screen)"
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: PC (Windows version, PadDesk version) / PC (versión de Windows y de PadDesk)
+      placeholder: "Windows 11 23H2, PadDesk 3.0.0 (exe)"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (PadDesk.log or debug.bat output) / Registro
+      render: text

@@ -1,0 +1,99 @@
+{
+  "id": "zoom",
+  "icon": "📹",
+  "author": "PadDesk",
+  "name": {
+    "es": "Zoom",
+    "en": "Zoom"
+  },
+  "description": {
+    "es": "Atajos de reuniones de Zoom (Windows: Alt; Mac: ⌘).",
+    "en": "Zoom meeting shortcuts (Windows: Alt; Mac: ⌘)."
+  },
+  "platforms": [
+    "windows"
+  ],
+  "page": {
+    "name": {
+      "es": "Zoom",
+      "en": "Zoom"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Micrófono",
+          "en": "Mic"
+        },
+        "icon": "🎙️",
+        "color": "#2563eb",
+        "action": {
+          "type": "keys",
+          "keys": "alt+a"
+        }
+      },
+      {
+        "label": {
+          "es": "Cámara",
+          "en": "Camera"
+        },
+        "icon": "📷",
+        "color": "#2563eb",
+        "action": {
+          "type": "keys",
+          "keys": "alt+v"
+        }
+      },
+      {
+        "label": {
+          "es": "Compartir",
+          "en": "Share"
+        },
+        "icon": "🖥️",
+        "color": "#2f9e6e",
+        "action": {
+          "type": "keys",
+          "keys": "alt+s"
+        }
+      },
+      {
+        "label": {
+          "es": "Levantar mano",
+          "en": "Raise hand"
+        },
+        "icon": "✋",
+        "color": "#e0a800",
+        "action": {
+          "type": "keys",
+          "keys": "alt+y"
+        }
+      },
+      {
+        "label": {
+          "es": "Grabar",
+          "en": "Record"
+        },
+        "icon": "⏺️",
+        "color": "#d64545",
+        "action": {
+          "type": "keys",
+          "keys": "alt+r"
+        }
+      },
+      {
+        "label": {
+          "es": "Salir",
+          "en": "Leave"
+        },
+        "icon": "📵",
+        "color": "#8b2c3b",
+        "action": {
+          "type": "keys",
+          "keys": "alt+q"
+        }
+      }
+    ],
+    "apps": [
+      "zoom"
+    ]
+  }
+}

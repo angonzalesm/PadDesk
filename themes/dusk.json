@@ -1,0 +1,20 @@
+{
+  "id": "dusk",
+  "name": {
+    "es": "Atardecer",
+    "en": "Dusk"
+  },
+  "author": "PadDesk",
+  "preview": [
+    "#3b0764",
+    "#db2777",
+    "#f97316"
+  ],
+  "theme": {
+    "mode": "dark",
+    "accent": "#f97316",
+    "wallpaper": "dusk",
+    "keyStyle": "ios",
+    "glass": true
+  }
+}

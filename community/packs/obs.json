@@ -1,0 +1,97 @@
+{
+  "id": "obs",
+  "icon": "🎬",
+  "author": "PadDesk",
+  "name": {
+    "es": "OBS Studio",
+    "en": "OBS Studio"
+  },
+  "description": {
+    "es": "Grabar, transmitir y cambiar escenas. Asigna estos atajos en OBS → Ajustes → Atajos.",
+    "en": "Record, stream and switch scenes. Assign these hotkeys in OBS → Settings → Hotkeys."
+  },
+  "page": {
+    "name": {
+      "es": "OBS",
+      "en": "OBS"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Grabar",
+          "en": "Record"
+        },
+        "icon": "⏺️",
+        "color": "#d64545",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+alt+r"
+        }
+      },
+      {
+        "label": {
+          "es": "Transmitir",
+          "en": "Stream"
+        },
+        "icon": "📡",
+        "color": "#7c4dce",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+alt+s"
+        }
+      },
+      {
+        "label": {
+          "es": "Escena 1",
+          "en": "Scene 1"
+        },
+        "icon": "1️⃣",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+alt+1"
+        }
+      },
+      {
+        "label": {
+          "es": "Escena 2",
+          "en": "Scene 2"
+        },
+        "icon": "2️⃣",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+alt+2"
+        }
+      },
+      {
+        "label": {
+          "es": "Escena 3",
+          "en": "Scene 3"
+        },
+        "icon": "3️⃣",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+alt+3"
+        }
+      },
+      {
+        "label": {
+          "es": "Mic OBS",
+          "en": "OBS mic"
+        },
+        "icon": "🎙️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+alt+m"
+        }
+      }
+    ],
+    "apps": [
+      "obs64",
+      "obs"
+    ]
+  }
+}

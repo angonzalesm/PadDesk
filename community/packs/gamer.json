@@ -1,0 +1,121 @@
+{
+ "id": "gamer",
+ "icon": "🎮",
+ "author": "PadDesk",
+ "name": {
+  "es": "Gaming",
+  "en": "Gaming"
+ },
+ "description": {
+  "es": "Discord, barra de juegos de Windows y capturas.",
+  "en": "Discord, Windows Game Bar and captures."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Gaming",
+   "en": "Gaming"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Micrófono Discord",
+     "en": "Discord mic"
+    },
+    "icon": "🎙️",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+m"
+    }
+   },
+   {
+    "label": {
+     "es": "Ensordecer",
+     "en": "Deafen"
+    },
+    "icon": "🎧",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+d"
+    }
+   },
+   {
+    "label": {
+     "es": "Barra de juegos",
+     "en": "Game Bar"
+    },
+    "icon": "🎮",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "win+g"
+    }
+   },
+   {
+    "label": {
+     "es": "Grabar clip",
+     "en": "Record clip"
+    },
+    "icon": "⏺️",
+    "color": "#d64545",
+    "action": {
+     "type": "keys",
+     "keys": "win+alt+r"
+    }
+   },
+   {
+    "label": {
+     "es": "Captura",
+     "en": "Screenshot"
+    },
+    "icon": "📸",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "win+alt+printscreen"
+    }
+   },
+   {
+    "label": {
+     "es": "Música",
+     "en": "Music"
+    },
+    "icon": "⏯️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "media",
+     "key": "play_pause"
+    }
+   },
+   {
+    "label": {
+     "es": "Volumen +",
+     "en": "Volume +"
+    },
+    "icon": "🔊",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "media",
+     "key": "vol_up"
+    }
+   },
+   {
+    "label": {
+     "es": "Volumen −",
+     "en": "Volume −"
+    },
+    "icon": "🔉",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "media",
+     "key": "vol_down"
+    }
+   }
+  ],
+  "apps": [
+   "discord"
+  ]
+ }
+}

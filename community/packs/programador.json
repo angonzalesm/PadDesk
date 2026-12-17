@@ -1,0 +1,123 @@
+{
+ "id": "programador",
+ "icon": "💻",
+ "author": "PadDesk",
+ "name": {
+  "es": "Programación",
+  "en": "Coding"
+ },
+ "description": {
+  "es": "VS Code, terminal y Git sin buscar atajos.",
+  "en": "VS Code, terminal and Git without hunting for shortcuts."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Programación",
+   "en": "Coding"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Comandos",
+     "en": "Commands"
+    },
+    "icon": "⌘",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+p"
+    }
+   },
+   {
+    "label": {
+     "es": "Ir a archivo",
+     "en": "Go to file"
+    },
+    "icon": "📄",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "mod+p"
+    }
+   },
+   {
+    "label": {
+     "es": "Terminal",
+     "en": "Terminal"
+    },
+    "icon": "⌨️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "ctrl+`"
+    }
+   },
+   {
+    "label": {
+     "es": "Comentar",
+     "en": "Comment"
+    },
+    "icon": "//",
+    "color": "#1b9aaa",
+    "action": {
+     "type": "keys",
+     "keys": "mod+/"
+    }
+   },
+   {
+    "label": {
+     "es": "Formatear",
+     "en": "Format"
+    },
+    "icon": "✨",
+    "color": "#7b5cd6",
+    "action": {
+     "type": "keys",
+     "keys": "shift+alt+f"
+    }
+   },
+   {
+    "label": {
+     "es": "Buscar todo",
+     "en": "Search all"
+    },
+    "icon": "🔍",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+shift+f"
+    }
+   },
+   {
+    "label": {
+     "es": "Depurar",
+     "en": "Debug"
+    },
+    "icon": "🐞",
+    "color": "#d64545",
+    "action": {
+     "type": "keys",
+     "keys": "f5"
+    }
+   },
+   {
+    "label": {
+     "es": "Git",
+     "en": "Source control"
+    },
+    "icon": "🌿",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "ctrl+shift+g"
+    }
+   }
+  ],
+  "apps": [
+   "code",
+   "cursor",
+   "visual studio code"
+  ]
+ }
+}

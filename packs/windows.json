@@ -1,0 +1,130 @@
+{
+  "icon": "🗂️",
+  "name": {
+    "es": "Windows",
+    "en": "Windows"
+  },
+  "description": {
+    "es": "Escritorio, ventanas, recortes, portapapeles, emojis y bloqueo.",
+    "en": "Desktop, windows, snipping, clipboard, emoji and lock."
+  },
+  "page": {
+    "name": {
+      "es": "Windows",
+      "en": "Windows"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Escritorio",
+          "en": "Desktop"
+        },
+        "icon": "🖥️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "win+d"
+        }
+      },
+      {
+        "label": {
+          "es": "Ventanas",
+          "en": "Task view"
+        },
+        "icon": "🗂️",
+        "color": "#475569",
+        "action": {
+          "type": "keys",
+          "keys": "win+tab"
+        }
+      },
+      {
+        "label": {
+          "es": "Recorte",
+          "en": "Snip"
+        },
+        "icon": "✂️",
+        "color": "#2f9e6e",
+        "action": {
+          "type": "keys",
+          "keys": "win+shift+s"
+        }
+      },
+      {
+        "label": {
+          "es": "Portapapeles",
+          "en": "Clipboard"
+        },
+        "icon": "📋",
+        "color": "#3b6fd8",
+        "action": {
+          "type": "keys",
+          "keys": "win+v"
+        }
+      },
+      {
+        "label": {
+          "es": "Emojis",
+          "en": "Emoji"
+        },
+        "icon": "😀",
+        "color": "#e0a800",
+        "action": {
+          "type": "keys",
+          "keys": "win+."
+        }
+      },
+      {
+        "label": {
+          "es": "Explorador",
+          "en": "Explorer"
+        },
+        "icon": "📁",
+        "color": "#c27c0e",
+        "action": {
+          "type": "keys",
+          "keys": "win+e"
+        }
+      },
+      {
+        "label": {
+          "es": "Admin. tareas",
+          "en": "Task Manager"
+        },
+        "icon": "📈",
+        "color": "#334155",
+        "action": {
+          "type": "keys",
+          "keys": "ctrl+shift+esc"
+        }
+      },
+      {
+        "label": {
+          "es": "Configuración",
+          "en": "Settings"
+        },
+        "icon": "⚙️",
+        "color": "#475569",
+        "action": {
+          "type": "open",
+          "target": "ms-settings:"
+        }
+      },
+      {
+        "label": {
+          "es": "Bloquear",
+          "en": "Lock"
+        },
+        "icon": "🔒",
+        "color": "#8b2c3b",
+        "action": {
+          "type": "lock"
+        }
+      }
+    ]
+  },
+  "id": "windows",
+  "platforms": [
+    "windows"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "icon": "📊",
+  "name": {
+    "es": "Power BI y Fabric",
+    "en": "Power BI & Fabric"
+  },
+  "description": {
+    "es": "Accesos al servicio de Power BI, Fabric y Power Automate.",
+    "en": "Shortcuts to the Power BI service, Fabric and Power Automate."
+  },
+  "page": {
+    "name": {
+      "es": "Power BI",
+      "en": "Power BI"
+    },
+    "buttons": [
+      {
+        "label": {
+          "es": "Power BI",
+          "en": "Power BI"
+        },
+        "icon": "📊",
+        "color": "#e0a800",
+        "action": {
+          "type": "open",
+          "target": "https://app.powerbi.com"
+        }
+      },
+      {
+        "label": {
+          "es": "Fabric",
+          "en": "Fabric"
+        },
+        "icon": "🧵",
+        "color": "#0f8b74",
+        "action": {
+          "type": "open",
+          "target": "https://app.fabric.microsoft.com"
+        }
+      },
+      {
+        "label": {
+          "es": "Power Automate",
+          "en": "Power Automate"
+        },
+        "icon": "⚡",
+        "color": "#2563eb",
+        "action": {
+          "type": "open",
+          "target": "https://make.powerautomate.com"
+        }
+      },
+      {
+        "label": {
+          "es": "Power Apps",
+          "en": "Power Apps"
+        },
+        "icon": "🧩",
+        "color": "#7c4dce",
+        "action": {
+          "type": "open",
+          "target": "https://make.powerapps.com"
+        }
+      },
+      {
+        "label": {
+          "es": "Guardar",
+          "en": "Save"
+        },
+        "icon": "💾",
+        "color": "#2f9e6e",
+        "action": {
+          "type": "keys",
+          "keys": "mod+s"
+        }
+      }
+    ],
+    "apps": [
+      "pbidesktop"
+    ]
+  },
+  "id": "powerbi"
+}

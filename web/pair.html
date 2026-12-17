@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PadDesk">
+<meta name="referrer" content="no-referrer">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<title>PadDesk</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0d14; color: #f4f5fa; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+  body { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center;
+         -webkit-box-pack: center; -webkit-justify-content: center; justify-content: center;
+         background: radial-gradient(circle at 20% 0%, #2a1f5c 0%, rgba(11,13,20,0) 55%), radial-gradient(circle at 90% 100%, #0d3b4f 0%, #0b0d14 60%); }
+  .card { box-sizing: border-box; width: 92%; max-width: 380px; padding: 28px 24px 24px; border-radius: 26px; background: rgba(255,255,255,0.06);
+          border: 1px solid rgba(255,255,255,0.1); -webkit-backdrop-filter: blur(20px); box-shadow: 0 20px 60px rgba(0,0,0,0.45); text-align: center; }
+  img { width: 64px; height: 64px; border-radius: 16px; }
+  h1 { font-size: 22px; margin: 14px 0 6px; font-weight: 700; }
+  p { margin: 0 0 18px; color: #aab0c4; font-size: 15px; line-height: 1.4; }
+  label { display: block; text-align: left; font-size: 13px; color: #aab0c4; margin: 12px 2px 6px; }
+  input { box-sizing: border-box; width: 100%; padding: 14px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.14);
+          background: rgba(0,0,0,0.3); color: #fff; font-size: 17px; -webkit-appearance: none; }
+  #code { font-size: 24px; letter-spacing: 4px; text-align: center; text-transform: uppercase; font-family: Menlo, Consolas, monospace; }
+  button { width: 100%; margin-top: 20px; padding: 15px; border: 0; border-radius: 14px; background: #5b6cff; color: #fff;
+           font-size: 17px; font-weight: 600; -webkit-appearance: none; }
+  button[disabled] { opacity: 0.5; }
+  .msg { min-height: 20px; margin-top: 14px; font-size: 14px; color: #ff8a8a; }
+  .ok { color: #6ee7a8; }
+  .lock { margin-top: 18px; font-size: 12px; color: #737a90; }
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="/icon.png" alt="">
+  <h1 id="t1">Emparejar este dispositivo</h1>
+  <p id="t2">Escribe el código que muestra PadDesk en tu PC (Editor → Acceso remoto).</p>
+  <label id="t3" for="code">Código</label>
+  <input id="code" maxlength="9" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH">
+  <label id="t4" for="name">Nombre de este dispositivo</label>
+  <input id="name" maxlength="40" autocomplete="off">
+  <button id="go">Emparejar</button>
+  <div class="msg" id="msg"></div>
+  <div class="lock" id="t5">🔒 Conexión cifrada directa con tu PC. Después te pedirá el PIN.</div>
+</div>
+<script>
+(function () {
+  var en = !/^es/i.test(navigator.language || '');
+  var T = en ? {
+    t1: 'Pair this device', t2: 'Type the code PadDesk shows on your PC (Editor → Remote access).', t3: 'Code',
+    t4: 'Name for this device', go: 'Pair', t5: '🔒 Encrypted, straight to your PC. Next it will ask for the PIN.',
+    bad: 'Wrong or expired code. Make a new one in the editor.', many: 'Too many tries from this connection. Try again in an hour.',
+    full: 'Too many paired devices: remove one in the editor.', net: 'Can’t reach the PC.', ok: 'Paired ✓'
+  } : {
+    t1: 'Emparejar este dispositivo', t2: 'Escribe el código que muestra PadDesk en tu PC (Editor → Acceso remoto).', t3: 'Código',
+    t4: 'Nombre de este dispositivo', go: 'Emparejar', t5: '🔒 Conexión cifrada directa con tu PC. Después te pedirá el PIN.',
+    bad: 'Código incorrecto o vencido. Genera uno nuevo en el editor.', many: 'Demasiados intentos desde esta conexión. Prueba en una hora.',
+    full: 'Hay demasiados dispositivos emparejados: quita uno en el editor.', net: 'No se puede llegar a la PC.', ok: 'Emparejado ✓'
+  };
+  var k;
+  for (k in T) { var el = document.getElementById(k); if (el) el.textContent = T[k]; }
+  var code = document.getElementById('code'), name = document.getElementById('name'), go = document.getElementById('go'), msg = document.getElementById('msg');
+  var ua = navigator.userAgent;
+  name.value = /iPad/.test(ua) ? 'iPad' : /iPhone/.test(ua) ? 'iPhone' : /Android/.test(ua) ? (/Mobile/.test(ua) ? 'Android' : 'Tablet Android') : 'Navegador';
+  var m = /[#&]pair=([A-Za-z0-9\-]+)/.exec(location.hash);
+  if (m) {
+    code.value = m[1].toUpperCase();
+    try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  }
+  code.oninput = function () {
+    var v = code.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
+    code.value = v.length > 4 ? v.slice(0, 4) + '-' + v.slice(4) : v;
+  };
+  code.oninput();
+  function send() {
+    msg.className = 'msg'; msg.textContent = '';
+    go.disabled = true;
+    var x = new XMLHttpRequest();
+    x.open('POST', '/away/pair', true);
+    x.setRequestHeader('Content-Type', 'application/json');
+    x.onload = function () {
+      go.disabled = false;
+      if (x.status === 200) { msg.className = 'msg ok'; msg.textContent = T.ok; setTimeout(function () { location.replace('/'); }, 500); return; }
+      msg.textContent = x.status === 429 ? T.many : x.status === 409 ? T.full : T.bad;
+    };
+    x.onerror = function () { go.disabled = false; msg.textContent = T.net; };
+    x.send(JSON.stringify({ code: code.value, name: name.value }));
+  }
+  go.onclick = send;
+  code.onkeyup = function (e) { if (e.keyCode === 13) send(); };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "id": "graphite-pro",
+  "name": {
+    "es": "Grafito Pro",
+    "en": "Graphite Pro"
+  },
+  "author": "PadDesk",
+  "preview": [
+    "#18181b",
+    "#3f3f46",
+    "#a1a1aa"
+  ],
+  "theme": {
+    "mode": "dark",
+    "accent": "#a1a1aa",
+    "wallpaper": "graphite",
+    "keyStyle": "tile",
+    "glass": false
+  }
+}

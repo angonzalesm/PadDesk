@@ -1,0 +1,123 @@
+{
+ "id": "video",
+ "icon": "🎬",
+ "author": "PadDesk",
+ "name": {
+  "es": "Edición de video",
+  "en": "Video editing"
+ },
+ "description": {
+  "es": "Cortar, reproducir y moverte por la línea de tiempo (Premiere y DaVinci).",
+  "en": "Cut, play and move along the timeline (Premiere and DaVinci)."
+ },
+ "platforms": null,
+ "page": {
+  "name": {
+   "es": "Edición de video",
+   "en": "Video editing"
+  },
+  "buttons": [
+   {
+    "label": {
+     "es": "Reproducir",
+     "en": "Play"
+    },
+    "icon": "⏯️",
+    "color": "#2f9e6e",
+    "action": {
+     "type": "keys",
+     "keys": "space"
+    }
+   },
+   {
+    "label": {
+     "es": "Cortar",
+     "en": "Cut"
+    },
+    "icon": "✂️",
+    "color": "#d64545",
+    "action": {
+     "type": "keys",
+     "keys": "mod+k"
+    }
+   },
+   {
+    "label": {
+     "es": "Atrás",
+     "en": "Back"
+    },
+    "icon": "⏪",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "j"
+    }
+   },
+   {
+    "label": {
+     "es": "Pausa",
+     "en": "Stop"
+    },
+    "icon": "⏸️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "k"
+    }
+   },
+   {
+    "label": {
+     "es": "Adelante",
+     "en": "Forward"
+    },
+    "icon": "⏩",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "l"
+    }
+   },
+   {
+    "label": {
+     "es": "Marca de entrada",
+     "en": "Mark in"
+    },
+    "icon": "⇤",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "i"
+    }
+   },
+   {
+    "label": {
+     "es": "Marca de salida",
+     "en": "Mark out"
+    },
+    "icon": "⇥",
+    "color": "#3b6fd8",
+    "action": {
+     "type": "keys",
+     "keys": "o"
+    }
+   },
+   {
+    "label": {
+     "es": "Deshacer",
+     "en": "Undo"
+    },
+    "icon": "↩️",
+    "color": "#5d6b82",
+    "action": {
+     "type": "keys",
+     "keys": "mod+z"
+    }
+   }
+  ],
+  "apps": [
+   "adobe premiere pro",
+   "resolve",
+   "davinci resolve"
+  ]
+ }
+}
