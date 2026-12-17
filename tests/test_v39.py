@@ -123,7 +123,17 @@ def test_v39_endpoints(srv):  # noqa: F811
 
 def test_bundled_gallery_without_url(srv):  # noqa: F811
     """3.9.2: the editor's gallery shows the designs that ship with PadDesk when no community URL is set."""
-    r = call(srv + "/api/admin/community")[1]
+    from paddesk import server
+    keep = server.APP.cfg.get()["communityUrl"]
+    d = server.APP.cfg.get()
+    d["communityUrl"] = ""
+    server.APP.cfg.save(d)
+    try:
+        r = call(srv + "/api/admin/community")[1]
+    finally:
+        d = server.APP.cfg.get()
+        d["communityUrl"] = keep
+        server.APP.cfg.save(d)
     assert r["ok"] and len(r["packs"]) >= 15 and all(p["url"].startswith("local:") for p in r["packs"])
     one = next(p for p in r["packs"] if p["id"] == "oficina")
     pk = call(srv + "/api/admin/community-pack?url=" + one["url"])[1]
