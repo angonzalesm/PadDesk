@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.10.1 — Pro works in the installed app
+
+- The Windows and Mac installers now include everything PadDesk Pro needs (`sqlite3` for PC notifications and `mss`
+  for the extended screen). Before, Pro couldn't load in the installed app and the editor said the `paddesk_pro`
+  folder was missing.
+- When `paddesk_pro` is present but can't load, the editor now shows the real reason instead of "folder missing".
+
 ## 3.10.0 — Remote access with no middleman, iPhone and Siri
 
 - **iPhone and phones:** the panel adapts by itself. Portrait: full-width widget cards that scroll and a 4-column
