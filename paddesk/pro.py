@@ -34,11 +34,15 @@ def init(demo=False):
     for folder in (os.path.join(DATA_DIR, "pro"), DATA_DIR):
         if os.path.isdir(os.path.join(folder, "paddesk_pro")) and folder not in sys.path:
             sys.path.insert(0, folder)
+    found = any(os.path.isdir(os.path.join(f, "paddesk_pro")) for f in (os.path.join(DATA_DIR, "pro"), DATA_DIR))
     try:
         _state["mod"] = importlib.import_module("paddesk_pro")
         _state["installed"] = True
-    except ImportError:
+    except ImportError as e:
         _state["installed"] = False
+        if found:                                # the folder is there but something it needs is missing
+            _state["error"] = "paddesk_pro no se pudo cargar / could not load: %s" % e
+            log.warning("[pro] %s", _state["error"])
     except Exception as e:                       # a broken Pro package must not stop PadDesk
         _state["error"] = "paddesk_pro: %s" % e
         log.warning("[pro] %s", e)
