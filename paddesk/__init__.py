@@ -1,2 +1,2 @@
 APP_NAME = "PadDesk"
-VERSION = "3.10.0"
+VERSION = "3.10.1"
