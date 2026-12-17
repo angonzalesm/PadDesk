@@ -22,7 +22,7 @@ jobs:
           python -m PyInstaller --noconfirm --clean --onefile --windowed --name PadDesk
           --icon assets/icon.ico
           --add-data "web;web" --add-data "assets;assets" --add-data "packs;packs" --add-data "themes;themes" --add-data "community;community" --add-data "plugins;plugins" --add-data "config.default.json;."
-          --collect-all winrt --collect-all pycaw --collect-all zeroconf --hidden-import win32timezone --hidden-import pystray._win32
+          --collect-all winrt --collect-all pycaw --collect-all zeroconf --hidden-import win32timezone --hidden-import pystray._win32 --hidden-import sqlite3 --collect-all mss
           PadDesk.py
       - name: Smoke test (demo mode starts and serves the panel)
         shell: pwsh
@@ -59,7 +59,7 @@ jobs:
           --icon assets/icon.png --osx-bundle-identifier com.paddesk.app
           --add-data "web:web" --add-data "assets:assets" --add-data "packs:packs" --add-data "themes:themes" --add-data "community:community"
           --add-data "plugins:plugins" --add-data "config.default.json:."
-          --collect-all zeroconf --hidden-import pystray._darwin
+          --collect-all zeroconf --hidden-import pystray._darwin --hidden-import sqlite3 --collect-all mss
           PadDesk.py
       - name: Menu-bar app + permission texts
         run: |
