@@ -7,7 +7,7 @@ python -m pip install --user --upgrade pyinstaller -r requirements.txt || goto :
 python -m PyInstaller --noconfirm --clean --onefile --windowed --name PadDesk ^
   --icon assets\icon.ico ^
   --add-data "web;web" --add-data "assets;assets" --add-data "packs;packs" --add-data "themes;themes" --add-data "community;community" --add-data "plugins;plugins" --add-data "config.default.json;." ^
-  --collect-all winrt --collect-all pycaw --collect-all zeroconf --hidden-import win32timezone --hidden-import pystray._win32 ^
+  --collect-all winrt --collect-all pycaw --collect-all zeroconf --hidden-import win32timezone --hidden-import pystray._win32 --hidden-import sqlite3 --collect-all mss ^
   PadDesk.py || goto :err
 copy /y dist\PadDesk.exe . >nul
 echo.
