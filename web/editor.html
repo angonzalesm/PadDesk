@@ -607,7 +607,7 @@ const I18N = {
     'pro.f1': '✨ IA con lo que copias y pedidos libres por voz', 'pro.f2': '🔴 Detección automática de llamadas', 'pro.f3': '🔔 Notificaciones de la PC en la tablet',
     'pro.f4': '⚡ Rutinas ilimitadas (gratis: 2)', 'pro.f5': '📱 Varias tablets con perfiles (puerta, reloj…)', 'pro.f6': '📊 Plugins de trabajo: Power Automate, GitHub, Outlook',
     'pro.key': 'Tu licencia', 'pro.activate': 'Activar', 'pro.offline': 'Se valida en esta PC, sin internet ni cuentas.',
-    'pro.noPkg': 'Licencia guardada. Falta la carpeta paddesk_pro: descárgala del correo de compra, cópiala junto a PadDesk.py y reinicia PadDesk.',
+    'pro.noPkg': 'Licencia guardada. Falta la carpeta paddesk_pro: descárgala del correo de compra, cópiala en la carpeta de PadDesk (junto a PadDesk.exe o PadDesk.py) y reinicia PadDesk.',
     'pro.okRestart': '¡Pro activado! Reinicia PadDesk (clic derecho en el ícono → Salir y ábrelo) para encender todo.', 'pro.moreRoutines': 'La versión gratis ejecuta las {n} primeras rutinas activas',
     'em.old': 'Ese emoji es nuevo: en iPads con iOS 12 se verá como un cuadro vacío.',
     'md.simple': '🙂 Simple', 'md.full': '🧰 Completo', 'md.toFull': 'Ver todas las opciones', 'md.toSimple': 'Ver solo lo esencial', 'md.nowSimple': 'Modo simple: solo lo esencial', 'md.nowFull': 'Modo completo: todas las opciones',
@@ -884,7 +884,7 @@ const I18N = {
     'pro.f1': '✨ AI on what you copy and free-form voice requests', 'pro.f2': '🔴 Automatic call detection', 'pro.f3': '🔔 Computer notifications on the tablet',
     'pro.f4': '⚡ Unlimited routines (free: 2)', 'pro.f5': '📱 Several tablets with profiles (door, clock…)', 'pro.f6': '📊 Work plugins: Power Automate, GitHub, Outlook',
     'pro.key': 'Your license', 'pro.activate': 'Activate', 'pro.offline': 'Checked on this computer, no internet or account.',
-    'pro.noPkg': 'License saved. The paddesk_pro folder is missing: download it from your purchase email, copy it next to PadDesk.py and restart PadDesk.',
+    'pro.noPkg': 'License saved. The paddesk_pro folder is missing: download it from your purchase email, copy it into the PadDesk folder (next to PadDesk.exe or PadDesk.py) and restart PadDesk.',
     'pro.okRestart': 'Pro activated! Restart PadDesk (right-click the icon → Quit, then open it) to turn everything on.', 'pro.moreRoutines': 'The free version runs the first {n} active routines',
     'em.old': 'That emoji is new: iPads on iOS 12 will show an empty box.',
     'md.simple': '🙂 Simple', 'md.full': '🧰 Full', 'md.toFull': 'Show every option', 'md.toSimple': 'Show only the essentials', 'md.nowSimple': 'Simple mode: just the essentials', 'md.nowFull': 'Full mode: every option',
@@ -2034,7 +2034,7 @@ function renderPro() {
   box.innerHTML = `<div class="row"><h3 style="margin:0;flex:1">⭐ PadDesk Pro</h3><a class="btn primary" href="${esc(p.buyUrl)}" target="_blank" rel="noopener">${t('pro.buy')}</a></div>
     <div class="hint" style="margin-top:4px">${t('pro.lead')}</div>
     <ul class="pro-feats"><li>${t('pro.f1')}</li><li>${t('pro.f2')}</li><li>${t('pro.f3')}</li><li>${t('pro.f4')}</li><li>${t('pro.f5')}</li><li>${t('pro.f6')}</li></ul>
-    ${p.licensed && !p.installed ? `<div class="warn">${t('pro.noPkg')}</div>` : ''}
+    ${p.licensed && !p.installed ? `<div class="warn">${p.error ? esc(p.error) : t('pro.noPkg')}</div>` : ''}
     ${p.error ? `<div class="diag bad">⚠️ ${esc(p.error)}</div>` : ''}
     <label class="f">${t('pro.key')}</label><textarea id="proKey" style="min-height:64px;font-family:ui-monospace,monospace;font-size:12px" placeholder="PADDESK-…"></textarea>
     <div class="row" style="margin-top:8px"><button class="btn primary" id="proGo">${t('pro.activate')}</button><span class="hint" style="margin:0">${t('pro.offline')}</span></div>`;
@@ -2042,7 +2042,7 @@ function renderPro() {
     const r = await api('/api/admin/license', 'POST', { key: $('#proKey').value });
     if (!r.ok) return toast(r.error, 'err');
     await loadInfo(); renderPro();
-    toast(r.pro.installed ? t('pro.okRestart') : t('pro.noPkg'), r.pro.installed ? 'ok' : 'err');
+    toast(r.pro.installed ? t('pro.okRestart') : (r.pro.error || t('pro.noPkg')), r.pro.installed ? 'ok' : 'err');
   };
 }
 function backupBindings() {
