@@ -13,7 +13,7 @@ from . import license as lic
 from .log import log
 from .paths import DATA_DIR
 
-BUY_URL = "https://TU-TIENDA/paddesk-pro"          # your Paddle or Gumroad link (PadDesk-Pro/docs/TIENDA.md)
+BUY_URL = "https://angonzalesm.github.io/PadDesk/#comprar"   # opens the Paddle checkout on the landing page
 FREE_ROUTINES = 2
 LICENSE_PATH = os.path.join(DATA_DIR, "license.key")
 FEATURES = ("ai", "voice_ai", "notifications", "onair_auto", "routines", "profiles", "work_plugins",
