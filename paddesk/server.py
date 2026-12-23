@@ -866,7 +866,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/admin/update-install":
             try:
                 res = APP.updater.install()
-                if not getattr(APP, "demo", False):
+                if not getattr(APP, "demo", False) and not res.get("installer"):
                     from .updates import restart_later
                     restart_later()
                 return self._json(200, res)
