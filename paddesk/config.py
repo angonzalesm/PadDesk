@@ -100,6 +100,8 @@ def normalize(raw):
     d.setdefault("autoPages", True)
     d.setdefault("communityUrl", "")
     d.setdefault("updateRepo", "")
+    if d.get("updates") not in ("ask", "auto", "off"):
+        d["updates"] = "ask"
     from .ai import DEFAULT_AI
     d["ai"] = _merge(DEFAULT_AI, d.get("ai") if isinstance(d.get("ai"), dict) else {})
     if not isinstance(d["ai"].get("prompts"), list) or not d["ai"]["prompts"]:
