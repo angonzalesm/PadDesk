@@ -310,6 +310,8 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "site"))
     ap.add_argument("--price", default="US$ 19", help="PadDesk Pro price shown on the landing page")
     ap.add_argument("--buy", default="", help="checkout link for PadDesk Pro (default: paddesk/pro.py BUY_URL)")
+    ap.add_argument("--paddle-token", default="live_1d5d1cd14a132fb7eb0d4145d06", help="Paddle client-side token (public) for the overlay checkout")
+    ap.add_argument("--paddle-price", default="pri_01majh331jtjfbgcy7h2rj3k8z", help="Paddle price id of PadDesk Pro")
     ap.add_argument("--owner", default="Angel Gonzales", help="seller's name on the legal pages")
     ap.add_argument("--country", default="Perú", help="seller's country (Spanish name)")
     ap.add_argument("--country-en", default="Peru")
@@ -335,6 +337,7 @@ def main():
     with open(os.path.join(ROOT, "site_src", "landing.html"), encoding="utf-8") as f:     # 3.9.2: the new landing page
         landing = f.read()
     landing = landing.replace("__REPO__", repo).replace("__PRICE__", args.price).replace("__BUY__", args.buy or BUY_URL)
+    landing = landing.replace("__PADDLE_TOKEN__", args.paddle_token).replace("__PADDLE_PRICE__", args.paddle_price)
     with open(os.path.join(args.out, "index.html"), "w", encoding="utf-8") as f:
         f.write(landing)
     build_legal(args)
