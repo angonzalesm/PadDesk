@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.10.3 — Updates itself
+
+- **The installed app on Windows updates itself.** A few seconds after PadDesk opens (and every 6 hours) it looks for a
+  new release. Click **Update** in the editor or in the tray menu: PadDesk downloads the new installer, checks that its
+  size and SHA-256 match what GitHub publishes, closes, installs it silently and opens again. Settings, license, Pro and
+  plugins are kept. No admin rights, no firewall prompt.
+- New setting (Editor → Connection → Updates): *look and tell me* (default), *look and install automatically*, or
+  *don't look*.
+- The tray shows a one-time notice for each new version and an "Update to X" item.
+
 ## 3.10.2 — Smoother in Safari
 
 - The panel now writes to the page only when something actually changed. Before, every update from the PC (about
