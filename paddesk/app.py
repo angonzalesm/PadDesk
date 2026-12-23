@@ -105,7 +105,7 @@ def main(argv=None):
         app.smart = Smart(app.cfg)
         app.home = homeassistant.Home(app.cfg)
         app.recorder = macros.Recorder()
-    app.updater = Updater(app.cfg, app.live)
+    app.updater = Updater(app.cfg, app.live, start=False)
     app.plugins.live = app.live
     app.voice = Voice(app)
     if not args.demo:
@@ -152,10 +152,14 @@ def main(argv=None):
         finally:
             os._exit(0)
 
+    app.updater.quit = quit_all
+    if not args.demo:                       # look for a new version right after start-up, then every 6 h
+        threading.Thread(target=app.updater._run, daemon=True, name="updates").start()
+
     if not args.no_tray:
         try:
             from .tray import run_tray
-            run_tray(editor_url, quit_all)
+            run_tray(editor_url, quit_all, updater=app.updater)
             return
         except Exception as e:
             log.info("No tray icon (%s). Console mode; Ctrl+C to quit.", e)
