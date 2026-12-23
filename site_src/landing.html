@@ -149,7 +149,7 @@ footer .wrap { display: flex; gap: 20px; flex-wrap: wrap; }
       <a class="btn ghost" href="__REPO__/releases/latest"><span data-es>Descargar</span><span data-en>Download</span></a></div>
     <div class="card pro reveal"><h3>PadDesk Pro ⭐</h3><div class="amount">__PRICE__</div><p style="color:var(--tx2)"><span data-es>Pago único. Sostiene el proyecto gratis.</span><span data-en>One-time payment. Keeps the free project alive.</span></p>
       <ul><li><span data-es>Pantalla extendida fluida (hasta 30 fps)</span><span data-en>Fluid extended screen (up to 30 fps)</span></li><li><span data-es>Atajos automáticos para 16 apps</span><span data-en>Automatic shortcuts for 16 apps</span></li><li><span data-es>Llevar ventanas al iPad</span><span data-en>Send windows to the iPad</span></li><li><span data-es>Copiloto de reuniones con resumen IA</span><span data-en>Meeting copilot with AI summary</span></li><li><span data-es>IA, notificaciones, perfiles por tablet y plugins de trabajo</span><span data-en>AI, notifications, per-tablet profiles and work plugins</span></li></ul>
-      <a class="btn primary" href="__BUY__"><span data-es>Obtener Pro</span><span data-en>Get Pro</span></a></div>
+      <a class="btn primary" id="buyPro" href="__BUY__"><span data-es>Obtener Pro</span><span data-en>Get Pro</span></a></div>
   </div>
 </div></section>
 
@@ -183,6 +183,28 @@ footer .wrap { display: flex; gap: 20px; flex-wrap: wrap; }
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .15 });
     document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
   } else document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+})();
+</script>
+<script>
+// Paddle.js overlay checkout (client-side token is public by design; it can only open checkouts)
+(function () {
+  var TOKEN = '__PADDLE_TOKEN__', PRICE = '__PADDLE_PRICE__', btn = document.getElementById('buyPro');
+  if (!btn || TOKEN.indexOf('_') < 0 || TOKEN.indexOf('__') === 0) return;
+  var ready = false, want = false, failed = false;
+  function open() {
+    if (!ready) { want = true; return; }
+    Paddle.Checkout.open({ items: [{ priceId: PRICE, quantity: 1 }], settings: { displayMode: 'overlay', locale: document.documentElement.lang === 'en' ? 'en' : 'es' } });
+  }
+  btn.addEventListener('click', function (e) { if (failed) return; e.preventDefault(); open(); });
+  var s = document.createElement('script');
+  s.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
+  s.onload = function () {
+    try { Paddle.Initialize({ token: TOKEN }); ready = true; } catch (e) { failed = true; return; }
+    if (want || location.hash === '#comprar' || location.hash === '#buy') open();
+  };
+  s.onerror = function () { failed = true; };
+  document.head.appendChild(s);
+  if (location.hash === '#comprar' || location.hash === '#buy') { var pr = document.getElementById('precios'); if (pr) pr.scrollIntoView(); }
 })();
 </script>
 </body>
