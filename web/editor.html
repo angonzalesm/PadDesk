@@ -750,7 +750,8 @@ const I18N = {
     'up.title': '⬆️ Actualizaciones y red', 'up.mdns': 'Nombre en la red (Bonjour)', 'up.mdnsHint': 'En el iPad abre {u} sin escribir la IP.',
     'up.mdnsErr': 'No disponible: {e}', 'up.repo': 'Repositorio de GitHub', 'up.repoHint': 'Formato usuario/PadDesk. PadDesk revisa nuevas versiones dos veces al día.',
     'up.check': 'Buscar actualizaciones', 'up.install': 'Actualizar a {v}', 'up.latest': 'Tienes la última versión ({v}) ✓', 'up.avail': 'Nueva versión {v} disponible',
-    'up.page': 'Ver la versión', 'up.exe': 'Con PadDesk.exe, descarga la nueva versión desde la página.', 'up.done': 'Actualizado. PadDesk se reinicia…', 'up.noRepo': 'Indica el repositorio y guarda.',
+    'up.page': 'Ver la versión', 'up.exe': 'En Mac, descarga la nueva versión desde la página.', 'up.doneExe': 'Descargada y verificada {v}. PadDesk se cierra, se actualiza y vuelve a abrirse solo en unos segundos.',
+    'up.mode': 'Al abrir PadDesk', 'up.m.ask': 'Buscar versiones nuevas y avisarme', 'up.m.auto': 'Buscar e instalar automáticamente', 'up.m.off': 'No buscar', 'up.done': 'Actualizado. PadDesk se reinicia…', 'up.noRepo': 'Indica el repositorio y guarda.',
     'wd.usage': 'Tiempo de uso', 'wd.usage.d': 'Cuánto usas cada app de la PC hoy y en la semana (como en el iPhone).',
     'ut.priv': '🔒 Solo se cuenta mientras este widget está activo. Los datos quedan en esta PC (usage.json, 30 días).', 'ut.reset': 'Borrar historial', 'ut.resetOk': 'Historial borrado'
   },
@@ -1027,7 +1028,8 @@ const I18N = {
     'up.title': '⬆️ Updates and network', 'up.mdns': 'Network name (Bonjour)', 'up.mdnsHint': 'On the iPad, open {u} without typing the IP.',
     'up.mdnsErr': 'Not available: {e}', 'up.repo': 'GitHub repository', 'up.repoHint': 'Format user/PadDesk. PadDesk checks for new versions twice a day.',
     'up.check': 'Check for updates', 'up.install': 'Update to {v}', 'up.latest': 'You have the latest version ({v}) ✓', 'up.avail': 'New version {v} available',
-    'up.page': 'See the release', 'up.exe': 'With PadDesk.exe, download the new version from the page.', 'up.done': 'Updated. PadDesk is restarting…', 'up.noRepo': 'Set the repository and save.',
+    'up.page': 'See the release', 'up.exe': 'On Mac, download the new version from the page.', 'up.doneExe': 'Downloaded and verified {v}. PadDesk closes, updates and opens again by itself in a few seconds.',
+    'up.mode': 'When PadDesk opens', 'up.m.ask': 'Look for new versions and tell me', 'up.m.auto': 'Look for them and install automatically', 'up.m.off': "Don't look", 'up.done': 'Updated. PadDesk is restarting…', 'up.noRepo': 'Set the repository and save.',
     'wd.usage': 'Screen Time', 'wd.usage.d': 'How much you use each app on the computer today and this week (like on iPhone).',
     'ut.priv': '🔒 Only counted while this widget is on. Data stays on this computer (usage.json, 30 days).', 'ut.reset': 'Clear history', 'ut.resetOk': 'History cleared'
   }
@@ -1996,10 +1998,13 @@ function renderRemote() {
     <label class="f">${t('up.mdns')}</label><div class="row">${swH('mdOn', m.on)}<input type="text" id="mdName" value="${esc(m.name)}" style="width:180px"><code>.local</code></div>
     <div class="hint">${md && md.host ? t('up.mdnsHint', { u: `<code>${url}</code>` }) : md && md.error && md.error !== 'off' ? t('up.mdnsErr', { e: esc(md.error) }) : t('up.mdnsHint', { u: `<code>${url}</code>` })}</div>
     <label class="f">${t('up.repo')}</label><div class="row"><input type="text" id="upRepo" value="${esc(cfg.updateRepo || '')}" placeholder="usuario/PadDesk"><button class="btn" id="upCheck">${t('up.check')}</button></div>
-    <div class="hint">${t('up.repoHint')}</div><div id="upRes">${upHtml}</div>`;
+    <div class="hint">${t('up.repoHint')}</div>
+    <label class="f">${t('up.mode')}</label><select id="upMode">${['ask', 'auto', 'off'].map(k => `<option value="${k}" ${(cfg.updates || 'ask') === k ? 'selected' : ''}>${t('up.m.' + k)}</option>`).join('')}</select>
+    <div id="upRes">${upHtml}</div>`;
   $('#mdOn').onchange = e => { m.on = e.target.checked; touch(); };
   $('#mdName').oninput = e => { m.name = e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, ''); e.target.value = m.name; touch(); };
   $('#upRepo').oninput = e => { cfg.updateRepo = e.target.value.trim(); touch(); };
+  $('#upMode').onchange = e => { cfg.updates = e.target.value; touch(); };
   $('#upCheck').onclick = async () => {
     if (dirty()) return toast(t('saveFirst'), 'err');
     if (!cfg.updateRepo) return toast(t('up.noRepo'), 'err');
@@ -2010,7 +2015,8 @@ function renderRemote() {
   if (inst) inst.onclick = async () => {
     inst.disabled = true; inst.textContent = '…';
     const r = await api('/api/admin/update-install', 'POST', {});
-    if (r.ok) { toast(t('up.done'), 'ok'); setTimeout(() => location.reload(), 7000); } else { toast(r.error, 'err'); inst.disabled = false; }
+    if (r.ok && r.installer) { toast(t('up.doneExe', { v: r.version }), 'ok'); $('#upRes').innerHTML = `<div class="diag ok">${t('up.doneExe', { v: esc(r.version) })}</div>`; setTimeout(() => location.reload(), 45000); }
+    else if (r.ok) { toast(t('up.done'), 'ok'); setTimeout(() => location.reload(), 7000); } else { toast(r.error, 'err'); inst.disabled = false; inst.textContent = t('up.install', { v: up.latest.version }); }
   };
 }
 
