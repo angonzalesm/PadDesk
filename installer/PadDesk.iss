@@ -65,6 +65,8 @@ Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: 
 Filename: "{sys}\netsh.exe"; Parameters: "advfirewall firewall add rule name=""PadDesk"" dir=in action=allow program=""{app}\PadDesk.exe"" enable=yes profile=private"; \
   Flags: runhidden shellexec waituntilterminated; Verb: runas; Tasks: firewall
 Filename: "{app}\PadDesk.exe"; Description: "{cm:LaunchProgram,PadDesk}"; Flags: nowait postinstall skipifsilent
+; 3.10.3: after an in-app update (silent install) open PadDesk again
+Filename: "{app}\PadDesk.exe"; Flags: nowait; Check: WizardSilent
 
 [UninstallRun]
 Filename: "{sys}\netsh.exe"; Parameters: "advfirewall firewall delete rule name=""PadDesk"""; Flags: runhidden; RunOnceId: "fw"
