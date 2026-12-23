@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.10.2 — Smoother in Safari
+
+- The panel now writes to the page only when something actually changed. Before, every update from the PC (about
+  twice a second) rewrote the system numbers, mixer, music bar, weather, island and status bar even when nothing
+  changed, and each rewrite made Safari recalculate styles and layout. Idle page writes went from ~120 to ~5 a second.
+- The CPU/RAM rings no longer animate non-stop: they move in 3-point steps with a shorter transition, and not at all in
+  lite mode. Idle style recalculations dropped from ~53 to ~5 a second.
+
 ## 3.10.1 — Pro works in the installed app
 
 - The Windows and Mac installers now include everything PadDesk Pro needs (`sqlite3` for PC notifications and `mss`
